@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barrierefreie PDF – Inklusives Dokumentendesign für alle Nutzer | PDF24</title>
+    <meta name="description" content="Optimieren Sie PDF24 für barrierefreie Darstellung gemäß EU-Standards. PDF24 ermöglicht die Erstellung und Prüfung inklusiver Dokumente für Menschen mit Einschränkungen.">
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+<body>
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-file-pdf text-primary mr-2" style="font-size: 1.5rem;"></i>
+            <span class="font-weight-bold text-dark">PDF24</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="toolsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        PDF-Tools
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="toolsDropdown">
+                        <a class="dropdown-item" href="pdf-merge.html"><i class="fas fa-object-group mr-2"></i>Zusammenführen</a>
+                        <a class="dropdown-item" href="pdf-signature.html"><i class="fas fa-signature mr-2"></i>Digital Signieren</a>
+                        <a class="dropdown-item" href="pdf-rotate.html"><i class="fas fa-redo mr-2"></i>Seiten drehen</a>
+                        <a class="dropdown-item" href="pdf-convert.html"><i class="fas fa-exchange-alt mr-2"></i>Konvertieren</a>
+                        <a class="dropdown-item" href="pdf-ocr.html"><i class="fas fa-eye mr-2"></i>OCR-Texterkennung</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="solutionsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Lösungen
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                        <a class="dropdown-item" href="education-pdf.html"><i class="fas fa-graduation-cap mr-2"></i>Bildungsbereich</a>
+                        <a class="dropdown-item" href="invoice-pdf.html"><i class="fas fa-receipt mr-2"></i>Rechnungen</a>
+                        <a class="dropdown-item" href="accessible-pdf.html"><i class="fas fa-universal-access mr-2"></i>Barrierefreiheit</a>
+                        <a class="dropdown-item" href="cloud-storage.html"><i class="fas fa-cloud mr-2"></i>Cloud-Integration</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="secure-pdf.html">Sicherheit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="about.html">Über uns</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="contact.html">Kontakt</a>
+                </li>
+                <li class="nav-item ml-lg-2">
+                    <a class="btn btn-primary px-4 py-2" href="index.html#upload">PDF bearbeiten</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<main class="container-fluid p-0 bg-background">
+    <section class="jumbotron jumbotron-fluid bg-primary text-white text-center mb-0" style="background-color: #0052CC !important;">
+        <div class="container py-5">
+            <h1 class="display-4 font-weight-bold">Machen Sie Ihre PDF24 für alle zugänglich</h1>
+            <p class="lead mt-3">Mit automatischen Barrierefreiheit-Checks nach EU-Standards und WCAG 2.1.</p>
+            <a href="#accessibility-checker" class="btn btn-accent btn-lg mt-4">Barrierefreiheit prüfen</a>
+        </div>
+    </section>
+
+    <section id="accessibility-checker" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">Automatische Barrierefreiheit-Prüfung</h2>
+                    <p class="lead text-textSecondary">PDF24 integriert eine leistungsstarke Engine zur automatischen Prüfung Ihrer PDF24 auf Barrierefreiheit, um Inklusion zu gewährleisten und gesetzliche Anforderungen zu erfüllen.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Umfassender WCAG 2.1 AA Konformitäts-Check mit detailliertem Report</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>PDF/UA-Standard Validierung für universelle Zugänglichkeit</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Automatische Erkennung und Markierung von Problemen im Dokument</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Schritt-für-Schritt Reparatur-Anleitungen zur Behebung erkannter Mängel</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Generierung eines Compliance-Zertifikats für geprüfte Dokumente</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-accessibility-checker.jpeg" class="img-fluid rounded shadow-lg" alt="Desktop-Bildschirm zeigt ein übersichtliches Dashboard mit farbcodierten Status-Indikatoren für die Prüfung der Barrierefreiheit eines PDF24. Verschiedene Abschnitte sind grün, gelb und rot markiert, um den Konformitätsstatus anzuzeigen." width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Intuitive Barrierefreiheit-Checks auf einen Blick.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="eu-compliance" class="py-5">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">EU-Accessibility-Act konform</h2>
+                    <p class="lead text-textSecondary">Inklusion ist kein Luxus, sondern Pflicht. PDF24 hilft Ihnen dabei, rechtskonforme und menschenfreundliche Dokumente zu erstellen, die den neuen EU-Richtlinien entsprechen.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-balance-scale text-primary mr-2"></i>Full Compliance mit dem European Accessibility Act (EAA) ab 2025</li>
+                        <li class="mb-2"><i class="fas fa-balance-scale text-primary mr-2"></i>BITV 2.0 konforme Dokumentenerstellung für deutsche Behörden</li>
+                        <li class="mb-2"><i class="fas fa-balance-scale text-primary mr-2"></i>Einhaltung des EN 301 549 Standards für öffentliche Beschaffung</li>
+                        <li class="mb-2"><i class="fas fa-balance-scale text-primary mr-2"></i>Rechtssichere Dokumentation der Barrierefreiheit Ihrer Publikationen</li>
+                        <li class="mb-2"><i class="fas fa-balance-scale text-primary mr-2"></i>Automatisierte Audit-Trails für fiktive Compliance-Nachweise bei externen Prüfungen</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-eu-compliance.jpeg" class="img-fluid rounded shadow-lg" alt="Dokumente mit EU-Sternen und einem stilisierten Schloss-Symbol, die die Einhaltung von EU-Standards und Sicherheit symbolisieren." width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Rechtssichere Barrierefreiheit aus einer Hand.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="accessibility-features" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">Umfassende Accessibility-Features</h2>
+                    <p class="lead text-textSecondary">PDF24 geht über die reine Prüfung hinaus. Wir bieten Tools, die Ihnen helfen, Ihre PDF24 von Grund auf barrierefrei zu gestalten.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-tags text-primary mr-2"></i>Screen Reader Optimierung mit semantischen Tags für logische Lesereihenfolge</li>
+                        <li class="mb-2"><i class="fas fa-image text-primary mr-2"></i>Alternativtexte für Bilder und Grafiken automatisch generieren</li>
+                        <li class="mb-2"><i class="fas fa-adjust text-primary mr-2"></i>Kontrastprüfung nach WCAG-Richtlinien für optimale Lesbarkeit</li>
+                        <li class="mb-2"><i class="fas fa-bookmark text-primary mr-2"></i>Lesezeichen-Struktur für einfache Navigation mit Hilfstechnologien</li>
+                        <li class="mb-2"><i class="fas fa-keyboard text-primary mr-2"></i>Nahtlose Tastatur-Navigation ohne Maus-Abhängigkeit</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-accessibility-features.jpeg" class="img-fluid rounded shadow-lg" alt="Auf einer Computeroberfläche werden verschiedene Symbole dargestellt, die Funktionen zur Barrierefreiheit symbolisieren: eine sprechende Blase, ein Tastatursymbol, ein Regler für den Kontrast und ein Bild-Symbol mit einer Person."
+width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Tools für inklusives Design direkt integriert.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="assistive-technology" class="py-5">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">Optimiert für Hilfstechnologien</h2>
+                    <p class="lead text-textSecondary">PDF24 stellt sicher, dass Ihre Dokumente reibungslos mit den gängigsten Hilfstechnologien zusammenarbeiten und ein breites Publikum erreichen.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-headphones text-primary mr-2"></i>Kompatibilität mit JAWS, NVDA und VoiceOver Screenreadern</li>
+                        <li class="mb-2"><i class="fas fa-microphone text-primary mr-2"></i>Unterstützung für Dragon NaturallySpeaking Sprachsteuerung</li>
+                        <li class="mb-2"><i class="fas fa-search-plus text-primary mr-2"></i>Optimiert für Vergrößerungs-Software wie ZoomText</li>
+                        <li class="mb-2"><i class="fas fa-braille text-primary mr-2"></i>Braille-Display optimierte PDF-Strukturierung für taktile Ausgabe</li>
+                        <li class="mb-2"><i class="fas fa-gamepad text-primary mr-2"></i>Switch-Navigation für motorisch eingeschränkte Nutzer</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-assistive-technology.jpeg" class="img-fluid rounded shadow-lg" alt="Eine Reihe von Icons, die verschiedene Hilfstechnologien symbolisieren, darunter Kopfhörer für Screenreader, ein Mikrofon für Sprachsteuerung, ein Auge für Sehhilfen und Brailleschrift, um die universelle Kompatibilität zu verdeutlichen." width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Nahtlose Interaktion mit allen Hilfsmitteln.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="content-optimization" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">Inhalts-Optimierung für Zugänglichkeit</h2>
+                    <p class="lead text-textSecondary">Die Struktur Ihrer Inhalte ist entscheidend für die Zugänglichkeit. PDF24 unterstützt Sie bei der Optimierung jedes Details.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-sort-numeric-down-alt text-primary mr-2"></i>Automatische Überschriften-Hierarchie nach H1-H6 Standard</li>
+                        <li class="mb-2"><i class="fas fa-table text-primary mr-2"></i>Intelligente Tabellen-Strukturierung mit Header-Zuordnung</li>
+                        <li class="mb-2"><i class="fas fa-link text-primary mr-2"></i>Aussagekräftige Link-Beschreibungen für sinnvolle Navigation</li>
+                        <li class="mb-2"><i class="fas fa-language text-primary mr-2"></i>Präzises Sprach-Attribut-Setting für mehrsprachige Dokumente</li>
+                        <li class="mb-2"><i class="fas fa-stream text-primary mr-2"></i>Logische Lesereihenfolge durch intuitive Content-Reordering-Funktion</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-content-optimization.jpeg" class="img-fluid rounded shadow-lg" alt="Ein Diagramm oder eine Infografik, die die logische Struktur eines barrierefreien PDF-Dokuments darstellt, mit Pfeilen, die den Fluss der Inhalte zeigen und Tag-Symbole, die die hierarchische Gliederung verdeutlichen." width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Perfekte Struktur für maximale Verständlichkeit.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="industry-applications" class="py-5">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">Branchen-spezifische Anwendungen</h2>
+                    <p class="lead text-textSecondary">Die Anforderungen an barrierefreie Dokumente variieren. PDF24 bietet maßgeschneiderte Lösungen für diverse Branchen.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-building text-primary mr-2"></i>Behörden: BITV-konforme Formulare und Informationsdokumente</li>
+                        <li class="mb-2"><i class="fas fa-graduation-cap text-primary mr-2"></i>Bildung: Inklusive Lernmaterialien für alle Schüler zugänglich gestalten</li>
+                        <li class="mb-2"><i class="fas fa-heartbeat text-primary mr-2"></i>Gesundheitswesen: Patienteninformationen barrierefrei aufbereiten</li>
+                        <li class="mb-2"><i class="fas fa-piggy-bank text-primary mr-2"></i>Finanzdienstleister: Zugängliche Vertragsunterlagen und Berichte</li>
+                        <li class="mb-2"><i class="fas fa-cash-register text-primary mr-2"></i>E-Commerce: Barrierefreie Produktkataloge und Anleitungen für Kunden</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-industry-applications.jpeg" class="img-fluid rounded shadow-lg" alt="Eine Collage aus Icons, die verschiedene Branchen repräsentieren, um die Vielseitigkeit der Barrierefreiheitslösungen von PDF24 zu veranschaulichen. Symbole könnten Gebäude, Bücher, Herzen, Geld und Einkaufswagen umfassen." width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Passgenaue Lösungen für jede Branche.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testing-validation" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="h3 font-weight-bold mb-4 text-text">Umfassendes Testing und Validierung</h2>
+                    <p class="lead text-textSecondary">Vertrauen ist gut, Kontrolle ist besser. PDF24 bietet robuste Testmethoden, die Ihnen Sicherheit geben.</p>
+                    <ul class="list-unstyled text-textSecondary">
+                        <li class="mb-2"><i class="fas fa-robot text-primary mr-2"></i>Automatisierte Accessibility-Tests mit über 50 Kriterien</li>
+                        <li class="mb-2"><i class="fas fa-user-check text-primary mr-2"></i>Manuelle Prüfung durch zertifizierte Accessibility-Experten</li>
+                        <li class="mb-2"><i class="fas fa-users text-primary mr-2"></i>User-Testing mit echten Nutzern von Hilfstechnologien für authentisches Feedback</li>
+                        <li class="mb-2"><i class="fas fa-sync-alt text-primary mr-2"></i>Kontinuierliche Überwachung und Anpassung nach Software-Updates</li>
+                        <li class="mb-2"><i class="fas fa-clipboard-check text-primary mr-2"></i>Umfassende Compliance-Berichte für interne und externe Audits</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <figure class="figure w-100 text-center">
+                        <img src="./images/accessible-pdf-testing-validation.jpeg" class="img-fluid rounded shadow-lg" alt="Ein Qualitätssiegel oder ein Abzeichen, das Testing und Validierung symbolisiert, möglicherweise mit einem Haken und Lupensymbolen, um Präzision und Sorgfalt zu vermitteln." width="640" height="480">
+                        <figcaption class="figure-caption text-textSecondary mt-2">Geprüfte Qualität für maximale Barrierefreiheit.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="accessibility-cta" class="py-5 bg-primaryDark text-white text-center">
+        <div class="container">
+            <h2 class="h3 font-weight-bold mb-4">Inklusion jetzt umsetzen</h2>
+            <p class="lead mb-4">Bereit, den nächsten Schritt zu machen? Wir bieten maßgeschneiderte Lösungen für Ihre Anforderungen an barrierefreie Dokumente.</p>
+            <div class="d-flex justify-content-center flex-wrap">
+                <a href="#" class="btn btn-secondary btn-lg mx-2 mb-3 mb-md-0">Kostenlose Analyse anfordern</a>
+                <a href="#" class="btn btn-outline-light btn-lg mx-2">Schulungen & Beratung</a>
+                <a href="mailto:support@skriptumflow.de" class="btn btn-outline-light btn-lg mx-2">Kontaktieren Sie uns</a>
+            </div>
+        </div>
+    </section>
+</main><footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="mb-3">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i>
+                    PDF24
+                </h5>
+                <p class="text-muted">Professionelle PDF-Bearbeitung online. Sicher, schnell und DSGVO-konform aus Frankfurt am Main.</p>
+                <div class="mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Schillerstraße 4502, Suite 300<br>
+                        60313 Frankfurt am Main, Deutschland
+                    </small>
+                </div>
+                <div>
+                    <small class="text-muted">
+                        <i class="fas fa-phone mr-1"></i>
+                        +49 69 90013456
+                    </small><br>
+                    <small class="text-muted">
+                        <i class="fas fa-envelope mr-1"></i>
+                        support@skriptumflow.de
+                    </small>
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">PDF-Tools</h6>
+                <ul class="list-unstyled">
+                    <li><a href="pdf-merge.html" class="text-muted small hover-primary">Zusammenführen</a></li>
+                    <li><a href="pdf-signature.html" class="text-muted small hover-primary">Digital Signieren</a></li>
+                    <li><a href="pdf-rotate.html" class="text-muted small hover-primary">Seiten drehen</a></li>
+                    <li><a href="pdf-convert.html" class="text-muted small hover-primary">Konvertieren</a></li>
+                    <li><a href="pdf-ocr.html" class="text-muted small hover-primary">OCR-Erkennung</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Speziallösungen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="education-pdf.html" class="text-muted small hover-primary">Bildungsbereich</a></li>
+                    <li><a href="invoice-pdf.html" class="text-muted small hover-primary">Rechnungen</a></li>
+                    <li><a href="accessible-pdf.html" class="text-muted small hover-primary">Barrierefreiheit</a></li>
+                    <li><a href="cloud-storage.html" class="text-muted small hover-primary">Cloud-Integration</a></li>
+                    <li><a href="secure-pdf.html" class="text-muted small hover-primary">Datensicherheit</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Unternehmen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-muted small hover-primary">Über uns</a></li>
+                    <li><a href="contact.html" class="text-muted small hover-primary">Kontakt & Support</a></li>
+                    <li><a href="terms.html" class="text-muted small hover-primary">AGB</a></li>
+                    <li><a href="privacy.html" class="text-muted small hover-primary">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Vertrauen & Sicherheit</h6>
+                <div class="mb-3">
+                    <small class="text-muted d-block mb-1"><i class="fas fa-shield-alt text-success mr-1"></i> DSGVO-konform</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-lock text-success mr-1"></i> SSL-verschlüsselt</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-server text-success mr-1"></i> Server in Deutschland</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-clock text-success mr-1"></i> 24h Auto-Löschung</small>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-secondary">
+        
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p class="mb-0 small text-muted">
+                    © 2024 PDF24. Alle Rechte vorbehalten. 
+                    Entwickelt in Frankfurt am Main mit <i class="fas fa-heart text-danger"></i> für bessere PDF-Workflows.
+                </p>
+            </div>
+            <div class="col-md-4 text-md-right">
+                <small class="text-muted">Made in Germany</small>
+                <i class="fas fa-flag text-warning ml-1" style="font-size: 0.8rem;"></i>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="cookieConsent" class="position-fixed" style="bottom: 20px; left: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.95); border-radius: 8px; padding: 20px; display: none;">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between">
+            <div class="mb-3 mb-md-0 mr-md-3">
+                <small class="text-light">
+                    <i class="fas fa-cookie-bite text-warning mr-2"></i>
+                    Wir verwenden Cookies, um Ihnen die beste Erfahrung zu bieten. 
+                    <a href="privacy.html" class="text-primary">Mehr erfahren</a>
+                </small>
+            </div>
+            <div class="d-flex">
+                <button type="button" class="btn btn-sm btn-outline-light mr-2" onclick="acceptCookies()">Akzeptieren</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="declineCookies()">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<script>
+// Cookie Consent Management
+function showCookieConsent() {
+    if (!localStorage.getItem('cookieConsent')) {
+        document.getElementById('cookieConsent').style.display = 'block';
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookieConsent', 'accepted');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+function declineCookies() {
+    localStorage.setItem('cookieConsent', 'declined');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+// Show cookie consent on page load
+document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(showCookieConsent, 2000);
+});
+
+// Smooth scrolling for anchor links
+$('a[href^="#"]').on('click', function(event) {
+    var target = $(this.getAttribute('href'));
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: target.offset().top - 80
+        }, 1000);
+    }
+});
+</script>
+
+</body>
+</html>

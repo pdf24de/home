@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF für Rechnungen – Automatisierte Verarbeitung & Signatur | PDF24</title>
+    <meta name="description" content="Automatisierte PDF-Lösungen für Rechnungen: OCR zur Datenextraktion, sichere Signatur und direkte Konvertierung – speziell für KMU und Buchhaltung.">
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+<body>
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-file-pdf text-primary mr-2" style="font-size: 1.5rem;"></i>
+            <span class="font-weight-bold text-dark">PDF24</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="toolsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        PDF-Tools
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="toolsDropdown">
+                        <a class="dropdown-item" href="pdf-merge.html"><i class="fas fa-object-group mr-2"></i>Zusammenführen</a>
+                        <a class="dropdown-item" href="pdf-signature.html"><i class="fas fa-signature mr-2"></i>Digital Signieren</a>
+                        <a class="dropdown-item" href="pdf-rotate.html"><i class="fas fa-redo mr-2"></i>Seiten drehen</a>
+                        <a class="dropdown-item" href="pdf-convert.html"><i class="fas fa-exchange-alt mr-2"></i>Konvertieren</a>
+                        <a class="dropdown-item" href="pdf-ocr.html"><i class="fas fa-eye mr-2"></i>OCR-Texterkennung</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="solutionsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Lösungen
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                        <a class="dropdown-item" href="education-pdf.html"><i class="fas fa-graduation-cap mr-2"></i>Bildungsbereich</a>
+                        <a class="dropdown-item active" href="invoice-pdf.html"><i class="fas fa-receipt mr-2"></i>Rechnungen</a>
+                        <a class="dropdown-item" href="accessible-pdf.html"><i class="fas fa-universal-access mr-2"></i>Barrierefreiheit</a>
+                        <a class="dropdown-item" href="cloud-storage.html"><i class="fas fa-cloud mr-2"></i>Cloud-Integration</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="secure-pdf.html">Sicherheit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="about.html">Über uns</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="contact.html">Kontakt</a>
+                </li>
+                <li class="nav-item ml-lg-2">
+                    <a class="btn btn-primary px-4 py-2" href="index.html#upload">PDF bearbeiten</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header><main class="container py-5">
+    <section id="hero" class="text-center mb-5">
+        <h1 class="display-4 font-weight-bold" style="color: #1E1E1E;">Automatisieren Sie Ihre komplette Rechnungsverarbeitung – von der OCR-Extraktion bis zur digitalen Freigabe in Sekunden statt Stunden</h1>
+        <p class="lead mt-3 mb-4" style="color: #5A5A5A;">PDF24 Invoice verwandelt Ihre Buchhaltung in einen effizienten, digitalen Workflow.</p>
+        <figure class="figure mb-4">
+            <img src="images/invoice-pdf-hero-office-automation.jpeg" class="img-fluid rounded shadow" alt="Büroarbeitsplatz mit fließenden digitalen Prozessen und Dokumenten, symbolisiert automatisierte Rechnungsverarbeitung." width="1280" height="720">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Effiziente Rechnungsverarbeitung, digital und automatisiert.</figcaption>
+        </figure>
+        <a href="#invoice-automation-cta" class="btn btn-primary btn-lg mt-3" style="background-color: #0052CC; border-color: #0052CC;">Rechnungs-Automatisierung testen</a>
+    </section>
+
+    <section id="vollautomatische-rechnungsverarbeitung" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">Vollautomatische Rechnungsverarbeitung</h2>
+        <p style="color: #5A5A5A;">PDF24 automatisiert jeden Schritt Ihrer Rechnungsverarbeitung. Von der Mailbox-Integration bis zur finalen Buchung – erleben Sie eine Revolution in Ihrer Buchhaltung.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-check-circle mr-2" style="color: #007A99;"></i>E-Mail-Postfach-Integration für automatischen Rechnungsimport</li>
+            <li class="mb-2"><i class="fas fa-check-circle mr-2" style="color: #007A99;"></i>OCR-Extraktion: Betrag, Datum, Steuern, Lieferant automatisch erkennen</li>
+            <li class="mb-2"><i class="fas fa-check-circle mr-2" style="color: #007A99;"></i>Intelligente Kategorisierung nach Buchungskonten</li>
+            <li class="mb-2"><i class="fas fa-check-circle mr-2" style="color: #007A99;"></i>Automatisierter Workflow: Prüfung, Freigabe, Buchung</li>
+            <li class="mb-2"><i class="fas fa-check-circle mr-2" style="color: #007A99;"></i>Dashboard mit Echtzeit-Status aller Rechnungen</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-full-automation-pipeline.jpeg" class="img-fluid rounded shadow" alt="Schematische Darstellung eines vollständig automatisierten Rechnungsverarbeitungsprozesses mit Status-Indikatoren und digitalen Pfeilen." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Von Eingang bis Buchung: Ein transparenter, digitaler Workflow.</figcaption>
+        </figure>
+    </section>
+
+    <section id="präzise-datenextraktion-aus-rechnungen" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">Präzise Datenextraktion aus Rechnungen</h2>
+        <p style="color: #5A5A5A;">Unsere KI-gestützte OCR-Technologie erfasst Rechnungsdaten mit höchster Präzision und minimiert manuelle Eingriffe.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-chart-line mr-2" style="color: #007A99;"></i>KI-gestützte Erkennung von Rechnungsbeträgen und MwSt-Sätzen</li>
+            <li class="mb-2"><i class="fas fa-user-tag mr-2" style="color: #007A99;"></i>Automatische Lieferanten-Identifikation aus Datenbank</li>
+            <li class="mb-2"><i class="fas fa-sitemap mr-2" style="color: #007A99;"></i>Kostenstellen-Zuordnung basierend auf Beschreibungstext</li>
+            <li class="mb-2"><i class="fas fa-money-bill-wave mr-2" style="color: #007A99;"></i>Fremdwährungen automatisch umrechnen</li>
+            <li class="mb-2"><i class="fas fa-shield-alt mr-2" style="color: #007A99;"></i>Validierung gegen Plausibilitätsprüfungen</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-ocr-data-fields.jpeg" class="img-fluid rounded shadow" alt="Nahaufnahme einer digitalen Rechnung mit hervorgehobenen, automatisch erkannten Datenfeldern wie Betrag, Datum, Lieferant, demonstrierend die OCR-Funktionalität." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Datenfelder automatisch erkennen und korrekt zuordnen.</figcaption>
+        </figure>
+    </section>
+
+    <section id="digitale-freigabe-prozesse" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">Digitale Freigabe-Prozesse</h2>
+        <p style="color: #5A5A5A;">Definieren Sie transparente mehrstufige Freigabe-Workflows und beschleunigen Sie Genehmigungen mit digitalen Signaturen.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-users-cog mr-2" style="color: #007A99;"></i>Mehrstufige Freigabe-Workflows je nach Rechnungsbetrag</li>
+            <li class="mb-2"><i class="fas fa-envelope-open-text mr-2" style="color: #007A99;"></i>E-Mail-Benachrichtigungen mit Ein-Klick-Freigabe</li>
+            <li class="mb-2"><i class="fas fa-mobile-alt mr-2" style="color: #007A99;"></i>Mobile App für Freigaben von unterwegs</li>
+            <li class="mb-2"><i class="fas fa-file-signature mr-2" style="color: #007A99;"></i>Digitale Signatur für rechtssichere Genehmigungen</li>
+            <li class="mb-2"><i class="fas fa-bell mr-2" style="color: #007A99;"></i>Eskalations-Management bei Freigabe-Verzögerungen</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-approval-workflow.jpeg" class="img-fluid rounded shadow" alt="Screenshot eines Workflow-Designers, der mehrstufige Freigabeprozesse für Rechnungen mit verschiedenen Benutzerrollen und Entscheidungsbäumen anzeigt." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Schnelle und revisionssichere Freigaben, jederzeit und überall.</figcaption>
+        </figure>
+    </section>
+
+    <section id="nahtlose-buchungssystem-integration" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">Nahtlose Buchungssystem-Integration</h2>
+        <p style="color: #5A5A5A;">PDF24 fügt sich perfekt in Ihre bestehende Systemlandschaft ein – für eine durchgängige Datenkonsistenz.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-link mr-2" style="color: #007A99;"></i>DATEV-Schnittstelle für deutschen Mittelstand</li>
+            <li class="mb-2"><i class="fas fa-link mr-2" style="color: #007A99;"></i>SAP Business One und S/4HANA Konnektoren</li>
+            <li class="mb-2"><i class="fas fa-link mr-2" style="color: #007A99;"></i>Lexware und SAGE Integration</li>
+            <li class="mb-2"><i class="fas fa-link mr-2" style="color: #007A99;"></i>API für Custom-ERP-Systeme und Eigenentwicklungen</li>
+            <li class="mb-2"><i class="fas fa-link mr-2" style="color: #007A99;"></i>Automatische Buchungssatz-Erstellung</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-erp-integration-icons.jpeg" class="img-fluid rounded shadow" alt="Reihen von Icons, die gängige ERP-Systeme wie SAP, DATEV, Sage und Lexware darstellen und eine nahtlose Integration mit PDF24 signalisieren." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Kompatibel mit Ihren bevorzugten Buchhaltungssystemen.</figcaption>
+        </figure>
+    </section>
+
+    <section id="gobd-konforme-archivierung" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">GoBD-konforme Archivierung</h2>
+        <p style="color: #5A5A5A;">Bewahren Sie Ihre Rechnungen revisionssicher und GoBD-konform auf – mit garantierter Verfügbarkeit und schnellem Zugriff.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-lock mr-2" style="color: #007A99;"></i>Revisionssichere Langzeit-Archivierung nach GoBD</li>
+            <li class="mb-2"><i class="fas fa-search mr-2" style="color: #007A99;"></i>Automatische Indexierung für schnelle Suche</li>
+            <li class="mb-2"><i class="fas fa-file-alt mr-2" style="color: #007A99;"></i>Audit-Trail für alle Verarbeitungsschritte</li>
+            <li class="mb-2"><i class="fas fa-file-export mr-2" style="color: #007A99;"></i>Export-Funktionen für Betriebsprüfungen</li>
+            <li class="mb-2"><i class="fas fa-calendar-alt mr-2" style="color: #007A99;"></i>10-Jahres-Archivierung mit Verfügbarkeitsgarantie</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-gobd-archive.jpeg" class="img-fluid rounded shadow" alt="Abstrakte Darstellung eines sicheren digitalen Archivs mit mehreren digitalen Dokumenten, die sicher in Ordnern oder Cloud-Symbolen abgelegt sind und Compliance und Sicherheit symbolisieren." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Revisionssicher und jederzeit zugänglich.</figcaption>
+        </figure>
+    </section>
+
+    <section id="intelligente-betrugs-erkennung" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">Intelligente Betrugs-Erkennung</h2>
+        <p style="color: #5A5A5A;">Unsere Systeme erkennen Anomalien und potenzielle Betrugsfälle frühzeitig, um Ihre Finanzen zu schützen.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-exclamation-triangle mr-2" style="color: #007A99;"></i>Automatische Duplikats-Erkennung bei Doppelrechnungen</li>
+            <li class="mb-2"><i class="fas fa-chart-pie mr-2" style="color: #007A99;"></i>Plausibilitäts-Checks für Rechnungsbeträge</li>
+            <li class="mb-2"><i class="fas fa-ban mr-2" style="color: #007A99;"></i>Lieferanten-Blacklist und Fraud-Monitoring</li>
+            <li class="mb-2"><i class="fas fa-chart-line mr-2" style="color: #007A99;"></i>Anomalie-Erkennung bei ungewöhnlichen Buchungsmustern</li>
+            <li class="mb-2"><i class="fas fa-bell mr-2" style="color: #007A99;"></i>Compliance-Alerts für kritische Transaktionen</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-fraud-detection.jpeg" class="img-fluid rounded shadow" alt="Digitales Dashboard oder Bildschirmansicht, die Diagramme, Warnungen und farbliche Hervorhebungen von potenziellen Betrugsfällen in Rechnungsdaten darstellt." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Früherkennung und Schutz vor Finanzrisiken.</figcaption>
+        </figure>
+    </section>
+
+    <section id="rechnungsanalyse-und-reporting" class="mb-5 p-4 rounded shadow-sm" style="background-color: #F9FAFC;">
+        <h2 class="h3 font-weight-bold mb-4" style="color: #1E1E1E;">Rechnungsanalyse und Reporting</h2>
+        <p style="color: #5A5A5A;">Erhalten Sie tiefe Einblicke in Ihre Ausgaben und optimieren Sie Ihre Beschaffungsprozesse mit umfassenden Berichten.</p>
+        <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-chart-bar mr-2" style="color: #007A99;"></i>Echtzeit-Dashboard für Rechnungsstatistiken</li>
+            <li class="mb-2"><i class="fas fa-handshake mr-2" style="color: #007A99;"></i>Lieferanten-Performance-Analyse</li>
+            <li class="mb-2"><i class="fas fa-project-diagram mr-2" style="color: #007A99;"></i>Kostenstellen-Reporting mit Drill-Down-Funktionen</li>
+            <li class="mb-2"><i class="fas fa-coins mr-2" style="color: #007A99;"></i>Cash-Flow-Prognosen basierend auf offenen Rechnungen</li>
+            <li class="mb-2"><i class="fas fa-file-csv mr-2" style="color: #007A99;"></i>Custom-Reports für Management und Controlling</li>
+        </ul>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-analytics-dashboard.jpeg" class="img-fluid rounded shadow" alt="Interaktives Dashboard mit verschiedenen Diagrammen, Graphen und Kennzahlen zur Rechnungsanalyse, Liquidität und Lieferantenperformance." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #5A5A5A;">Transparenz und Kontrolle über Ihre Ausgaben.</figcaption>
+        </figure>
+    </section>
+
+    <section id="rechnungsverarbeitung-revolutionieren" class="text-center p-5 rounded shadow" style="background-color: #0052CC; color: #F9FAFC;">
+        <h2 class="display-5 font-weight-bold mb-4">Bereit, Ihre Rechnungsverarbeitung zu revolutionieren?</h2>
+        <p class="lead mb-4">Erleben Sie die Effizienz, Sicherheit und Kontrolle von PDF24 Invoice selbst.</p>
+        <ul class="list-unstyled mb-4">
+            <li class="mb-2"><i class="fas fa-star mr-2" style="color: #FF6B35;"></i>30 Tage kostenlos testen mit 100 Rechnungen inklusive</li>
+            <li class="mb-2"><i class="fas fa-certificate mr-2" style="color: #FF6B35;"></i>ROI-Garantie: Mindestens 50% Zeitersparnis oder Geld zurück</li>
+            <li class="mb-2"><i class="fas fa-sync-alt mr-2" style="color: #FF6B35;"></i>Kostenlose Migration von bestehenden Systemen</li>
+            <li class="mb-2"><i class="fas fa-headset mr-2" style="color: #FF6B35;"></i>Dedicated Success Manager für Unternehmenskunden</li>
+            <li class="mb-2"><i class="fas fa-clock mr-2" style="color: #FF6B35;"></i>24/7 Support während der Implementierungsphase</li>
+        </ul>
+        <a href="mailto:support@skriptumflow.de" class="btn btn-lg" style="background-color: #FF6B35; color: #F9FAFC; border-color: #FF6B35;">Jetzt kostenlos testen</a>
+        <p class="mt-3" style="color: #F9FAFC;"><small>Oder <a href="#" class="text-decoration-underline" style="color: #F9FAFC;">kontaktieren Sie uns für eine Live-Demo</a>.</small></p>
+        <figure class="figure mt-4">
+            <img src="images/invoice-pdf-cta-test-success.jpeg" class="img-fluid rounded shadow" alt="Nahaufnahme einer Hand, die auf einem Tablet eine Checkliste abhakt, symbolisierend Effizienz, Erfolg und Abschluss einer Aufgabe." width="960" height="540">
+            <figcaption class="figure-caption text-center mt-2" style="color: #F9FAFC;">Ihre Reise zur automatisierten Buchhaltung beginnt hier.</figcaption>
+        </figure>
+    </section>
+</main><footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="mb-3">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i>
+                    PDF24
+                </h5>
+                <p class="text-muted">Professionelle PDF-Bearbeitung online. Sicher, schnell und DSGVO-konform aus Frankfurt am Main.</p>
+                <div class="mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Schillerstraße 4502, Suite 300<br>
+                        60313 Frankfurt am Main, Deutschland
+                    </small>
+                </div>
+                <div>
+                    <small class="text-muted">
+                        <i class="fas fa-phone mr-1"></i>
+                        +49 69 90013456
+                    </small><br>
+                    <small class="text-muted">
+                        <i class="fas fa-envelope mr-1"></i>
+                        support@skriptumflow.de
+                    </small>
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">PDF-Tools</h6>
+                <ul class="list-unstyled">
+                    <li><a href="pdf-merge.html" class="text-muted small hover-primary">Zusammenführen</a></li>
+                    <li><a href="pdf-signature.html" class="text-muted small hover-primary">Digital Signieren</a></li>
+                    <li><a href="pdf-rotate.html" class="text-muted small hover-primary">Seiten drehen</a></li>
+                    <li><a href="pdf-convert.html" class="text-muted small hover-primary">Konvertieren</a></li>
+                    <li><a href="pdf-ocr.html" class="text-muted small hover-primary">OCR-Erkennung</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Speziallösungen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="education-pdf.html" class="text-muted small hover-primary">Bildungsbereich</a></li>
+                    <li><a href="invoice-pdf.html" class="text-muted small hover-primary">Rechnungen</a></li>
+                    <li><a href="accessible-pdf.html" class="text-muted small hover-primary">Barrierefreiheit</a></li>
+                    <li><a href="cloud-storage.html" class="text-muted small hover-primary">Cloud-Integration</a></li>
+                    <li><a href="secure-pdf.html" class="text-muted small hover-primary">Datensicherheit</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Unternehmen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-muted small hover-primary">Über uns</a></li>
+                    <li><a href="contact.html" class="text-muted small hover-primary">Kontakt & Support</a></li>
+                    <li><a href="terms.html" class="text-muted small hover-primary">AGB</a></li>
+                    <li><a href="privacy.html" class="text-muted small hover-primary">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Vertrauen & Sicherheit</h6>
+                <div class="mb-3">
+                    <small class="text-muted d-block mb-1"><i class="fas fa-shield-alt text-success mr-1"></i> DSGVO-konform</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-lock text-success mr-1"></i> SSL-verschlüsselt</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-server text-success mr-1"></i> Server in Deutschland</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-clock text-success mr-1"></i> 24h Auto-Löschung</small>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-secondary">
+        
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p class="mb-0 small text-muted">
+                    © 2024 PDF24. Alle Rechte vorbehalten. 
+                    Entwickelt in Frankfurt am Main mit <i class="fas fa-heart text-danger"></i> für bessere PDF-Workflows.
+                </p>
+            </div>
+            <div class="col-md-4 text-md-right">
+                <small class="text-muted">Made in Germany</small>
+                <i class="fas fa-flag text-warning ml-1" style="font-size: 0.8rem;"></i>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="cookieConsent" class="position-fixed" style="bottom: 20px; left: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.95); border-radius: 8px; padding: 20px; display: none;">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between">
+            <div class="mb-3 mb-md-0 mr-md-3">
+                <small class="text-light">
+                    <i class="fas fa-cookie-bite text-warning mr-2"></i>
+                    Wir verwenden Cookies, um Ihnen die beste Erfahrung zu bieten. 
+                    <a href="privacy.html" class="text-primary">Mehr erfahren</a>
+                </small>
+            </div>
+            <div class="d-flex">
+                <button type="button" class="btn btn-sm btn-outline-light mr-2" onclick="acceptCookies()">Akzeptieren</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="declineCookies()">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<script>
+// Cookie Consent Management
+function showCookieConsent() {
+    if (!localStorage.getItem('cookieConsent')) {
+        document.getElementById('cookieConsent').style.display = 'block';
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookieConsent', 'accepted');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+function declineCookies() {
+    localStorage.setItem('cookieConsent', 'declined');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+// Show cookie consent on page load
+document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(showCookieConsent, 2000);
+});
+
+// Smooth scrolling for anchor links
+$('a[href^="#"]').on('click', function(event) {
+    var target = $(this.getAttribute('href'));
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: target.offset().top - 80
+        }, 1000);
+    }
+});
+</script>
+
+</body>
+</html>

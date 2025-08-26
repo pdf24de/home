@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF für Bildungsbereich – Tools für Schulen & Lehrkräfte | PDF24</title>
+    <meta name="description" content="Spezialisierte PDF-Werkzeuge für den Lehr- und Lernalltag: Arbeitsblätter erstellen, Prüfungen kombinieren, digitale Unterschriften für Bestätigungen und effizientes Dokumentenmanagement.">
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <style>
+        :root {
+            --primary: #0052CC;
+            --primary-light: #4C7AED;
+            --primary-dark: #003D99;
+            --secondary: #007A99;
+            --secondary-light: #339DB3;
+            --secondary-dark: #005C6E;
+            --accent: #FF6B35;
+            --accent-light: #FF8C66;
+            --accent-dark: #CC582A;
+            --background: #F9FAFC;
+            --text: #1E1E1E;
+            --text-secondary: #5A5A5A;
+        }
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: var(--text);
+            background-color: var(--background);
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+        }
+        .navbar-brand .text-primary {
+            color: var(--primary) !important;
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+        .text-primary {
+            color: var(--primary) !important;
+        }
+        .bg-primary {
+            background-color: var(--primary) !important;
+        }
+        .border-primary {
+            border-color: var(--primary) !important;
+        }
+        .text-secondary {
+            color: var(--text-secondary) !important;
+        }
+        .dropzone {
+            border: 2px dashed var(--primary-light);
+            background-color: #ffffff;
+            padding: 40px;
+            text-align: center;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .dropzone:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(0, 82, 204, 0.1);
+        }
+        .icon-large {
+            font-size: 3rem;
+            color: var(--primary);
+        }
+        .card {
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,.05);
+        }
+        .card-title {
+            color: var(--primary-dark);
+        }
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+        }
+        .stat-box {
+            background-color: #fff;
+            border-radius: .5rem;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,.04);
+        }
+        .stat-value {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 2.5rem;
+            color: var(--primary);
+        }
+        .stat-label {
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-file-pdf text-primary mr-2" style="font-size: 1.5rem;"></i>
+            <span class="font-weight-bold text-dark">PDF24</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="toolsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        PDF-Tools
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="toolsDropdown">
+                        <a class="dropdown-item" href="pdf-merge.html"><i class="fas fa-object-group mr-2"></i>Zusammenführen</a>
+                        <a class="dropdown-item" href="pdf-signature.html"><i class="fas fa-signature mr-2"></i>Digital Signieren</a>
+                        <a class="dropdown-item" href="pdf-rotate.html"><i class="fas fa-redo mr-2"></i>Seiten drehen</a>
+                        <a class="dropdown-item" href="pdf-convert.html"><i class="fas fa-exchange-alt mr-2"></i>Konvertieren</a>
+                        <a class="dropdown-item" href="pdf-ocr.html"><i class="fas fa-eye mr-2"></i>OCR-Texterkennung</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="solutionsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Lösungen
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                        <a class="dropdown-item" href="education-pdf.html"><i class="fas fa-graduation-cap mr-2"></i>Bildungsbereich</a>
+                        <a class="dropdown-item" href="invoice-pdf.html"><i class="fas fa-receipt mr-2"></i>Rechnungen</a>
+                        <a class="dropdown-item" href="accessible-pdf.html"><i class="fas fa-universal-access mr-2"></i>Barrierefreiheit</a>
+                        <a class="dropdown-item" href="cloud-storage.html"><i class="fas fa-cloud mr-2"></i>Cloud-Integration</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="secure-pdf.html">Sicherheit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="about.html">Über uns</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="contact.html">Kontakt</a>
+                </li>
+                <li class="nav-item ml-lg-2">
+                    <a class="btn btn-primary px-4 py-2" href="index.html#upload">PDF bearbeiten</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<main class="container-fluid px-0">
+    
+    <section class="jumbotron jumbotron-fluid text-white text-center py-5 mb-0" style="background-color: var(--primary-dark);">
+        <div class="container">
+            <figure class="mb-4">
+                <img src="./images/education-hero-main.jpeg" alt="Illustration einer Lehrkraft, die digitale Werkzeuge verwendet und Studenten, die auf Tablets lernen" width="1280" height="720" class="img-fluid rounded shadow">
+                <figcaption class="sr-only">Digitale Bildung mit PDF24</figcaption>
+            </figure>
+            <h1 class="display-4 font-weight-bold mb-3">Revolutionieren Sie Ihren Schulalltag mit PDF24 Education</h1>
+            <p class="lead mb-4">Speziell entwickelte PDF-Tools für Bildungseinrichtungen – von der Unterrichtsvorbereitung bis zur digitalen Prüfung. PDF24 Education macht Lehrkräfte produktiver und Lernprozesse digitaler.</p>
+            <a href="#education-cta" class="btn btn-lg btn-success font-weight-bold" style="background-color: var(--accent); border-color: var(--accent);">Bildungs-Tools testen</a>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4">
+                    <div class="stat-box">
+                        <div class="stat-value">Über 500</div>
+                        <div class="stat-label">Schulen nutzen unsere Tools</div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-box">
+                        <div class="stat-value">50%</div>
+                        <div class="stat-label">Zeitfsparnis bei der Vorbereitung</div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-box">
+                        <div class="stat-value">DSGVO</div>
+                        <div class="stat-label">Konforme Datenverarbeitung</div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-box">
+                        <div class="stat-value">Spezielle</div>
+                        <div class="stat-label">Bildungspreise</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="education-hub-dashboard" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Digitale Bildung mit PDF-Tools</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Ein Dashboard für Ihre digitale Klasse</h3>
+                    <p class="text-secondary">PDF24 bietet eine zentrale Plattform, die den Lehr- und Lernalltag revolutioniert. Von der Erstellung interaktiver Arbeitsblätter bis zum effizienten Prüfungsmanagement – alle Tools sind intuitiv bedienbar und aufeinander abgestimmt.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Arbeitsblatt-Generator mit Vorlagen für alle Fächer</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Prüfungs-Management: Erstellen, Verteilen, Korrigieren</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Klassen-Dokumentation und Portfolio-Erstellung</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Eltern-Kommunikation mit signierten Mitteilungen</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary mr-2"></i>Zeugnisse und Bescheinigungen digital ausstellen</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                     <figure>
+                        <img src="./images/education-education_hub_dashboard-overview.jpeg" alt="Dashboard-Ansicht einer Bildungsplattform mit verschiedenen PDF-Tools" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Bildungs-Dashboard mit Schnellzugriffen</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="worksheet-creation" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Arbeitsblätter professionell erstellen</h2>
+            <div class="row flex-row-reverse">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Von der Idee zum perfekten Lehrmaterial</h3>
+                    <p class="text-secondary">Sparen Sie wertvolle Zeit bei der Unterrichtsvorbereitung. Mit unserem intuitiven Editor gestalten Sie ansprechende und interaktive Arbeitsblätter, die sich an die individuellen Bedürfnisse Ihrer Schüler anpassen lassen.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-pen-nib text-primary mr-2"></i>Fach-spezifische Vorlagen: Mathematik, Deutsch, Naturwissenschaften</li>
+                        <li class="mb-2"><i class="fas fa-mouse-pointer text-primary mr-2"></i>Interaktive Elemente: Ausfüllfelder, Checkboxen, Dropdown-Menüs</li>
+                        <li class="mb-2"><i class="fas fa-check-double text-primary mr-2"></i>Automatische Lösungsblätter mit Bewertungsraster</li>
+                        <li class="mb-2"><i class="fas fa-cogs text-primary mr-2"></i>Differenzierung: Verschiedene Schwierigkeitsgrade aus einer Vorlage</li>
+                        <li class="mb-2"><i class="fas fa-qrcode text-primary mr-2"></i>QR-Code Integration für digitale Zusatzinhalte</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                    <figure>
+                        <img src="./images/education-worksheet_creation-editor.jpeg" alt="Drag & Drop Editor für Arbeitsblattgestaltung auf einem Tablet" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Arbeitsblätter einfach erstellen</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="digital-examination" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Digitale Prüfungen und Bewertung</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Sichere und effiziente Prüfungsabläufe</h3>
+                    <p class="text-secondary">Führen Sie Prüfungen digital durch und profitieren Sie von automatischer Bewertung sowie detaillierten Analysen. Unsere sichere Umgebung gewährleistet Fairness und schützt vor unerlaubten Hilfsmitteln.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-clock text-primary mr-2"></i>Online-Prüfungen mit automatischer Zeitbegrenzung</li>
+                        <li class="mb-2"><i class="fas fa-search text-primary mr-2"></i>Plagiatserkennung und Originalitätsprüfung</li>
+                        <li class="mb-2"><i class="fas fa-robot text-primary mr-2"></i>Automatische Bewertung von Multiple-Choice und Kurzantworten</li>
+                        <li class="mb-2"><i class="fas fa-lock text-primary mr-2"></i>Sichere Prüfungsumgebung mit Browser-Lockdown</li>
+                        <li class="mb-2"><i class="fas fa-chart-line text-primary mr-2"></i>Detaillierte Analyse der Prüfungsergebnisse</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                    <figure>
+                        <img src="./images/education-digital_examination-security.jpeg" alt="Sichere Online-Prüfungsumgebung mit einem Vorhängeschloss-Symbol" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Sicherheit bei digitalen Prüfungen</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="classroom-management" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Klassenraumverwaltung digital</h2>
+            <div class="row flex-row-reverse">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Effizienz für Ihren Schulalltag</h3>
+                    <p class="text-secondary">Verwalten Sie Ihre Klasse mühelos digital. PDF24 vereinfacht administrative Aufgaben, sodass Sie mehr Zeit für das Wesentliche haben: Ihre Schüler.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-clipboard-list text-primary mr-2"></i>Anwesenheitslisten mit digitaler Signatur</li>
+                        <li class="mb-2"><i class="fas fa-tasks text-primary mr-2"></i>Hausaufgaben-Verteilung und Einsammlung</li>
+                        <li class="mb-2"><i class="fas fa-file-invoice text-primary mr-2"></i>Notenverwaltung mit automatischen Berechnungen</li>
+                        <li class="mb-2"><i class="fas fa-envelope-open-text text-primary mr-2"></i>Eltern-Benachrichtigungen per sicherer PDF-Übertragung</li>
+                        <li class="mb-2"><i class="fas fa-user-graduate text-primary mr-2"></i>Schüler-Portfolio mit Lernfortschritt-Dokumentation</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                    <figure>
+                        <img src="./images/education-classroom_management-overview.jpeg" alt="Mobile Ansicht einer digitalen Klassenübersicht mit Schülerkarten" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Klassenverwaltung auf dem Smartphone</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="collaborative-learning" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Kollaboratives Lernen fördern</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Gemeinsam zum Erfolg</h3>
+                    <p class="text-secondary">Ermöglichen Sie echtes Teamwork mit PDF-Tools, die gemeinsames Bearbeiten, Feedback und Versionskontrolle unterstützen. Ideal für Gruppenprojekte und Peer-Reviews.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-users text-primary mr-2"></i>Gruppen-PDF24 mit gemeinsamer Bearbeitung</li>
+                        <li class="mb-2"><i class="fas fa-comments text-primary mr-2"></i>Peer-Review-Workflows für Schülerarbeiten</li>
+                        <li class="mb-2"><i class="fas fa-edit text-primary mr-2"></i>Kommentar- und Feedback-Funktionen für Lehrkräfte</li>
+                        <li class="mb-2"><i class="fas fa-code-branch text-primary mr-2"></i>Versions-Kontrolle für Projektarbeiten</li>
+                        <li class="mb-2"><i class="fas fa-chalkboard-teacher text-primary mr-2"></i>Präsentations-PDF24 für Schüler-Vorträge</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                    <figure>
+                        <img src="./images/education-collaborative_learning-teamwork.jpeg" alt="Schüler arbeiten kollaborativ an einem Tablet mit einem geteilten PDF" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Kollaboratives Arbeiten an Dokumenten</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="privacy-compliance" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Datenschutz im Bildungsbereich</h2>
+            <div class="row flex-row-reverse">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Ihre Daten sind bei uns sicher</h3>
+                    <p class="text-secondary">Wir nehmen den Schutz sensibler Schülerdaten sehr ernst. PDF24 ist vollständig DSGVO-konform und bietet Ihnen alle Werkzeuge, um Datenschutzrichtlinien einzuhalten und maximale Sicherheit zu gewährleisten.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-shield-alt text-primary mr-2"></i>DSGVO-konforme Verarbeitung von Schülerdaten</li>
+                        <li class="mb-2"><i class="fas fa-clipboard-check text-primary mr-2"></i>Eltern-Einverständnis-Management digital</li>
+                        <li class="mb-2"><i class="fas fa-user-secret text-primary mr-2"></i>Anonymisierung für Lernanalysen und Statistiken</li>
+                        <li class="mb-2"><i class="fas fa-archive text-primary mr-2"></i>Sichere Archivierung nach Bildungsgesetzen</li>
+                        <li class="mb-2"><i class="fas fa-history text-primary mr-2"></i>Audit-Trail für alle Datenverarbeitungsschritte</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                    <figure>
+                        <img src="./images/education-privacy_compliance-shield.jpeg" alt="Ein Schlosssymbol über gestapelten Dokumenten, das Datenschutz und Compliance symbolisiert" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Datenschutz und DSGVO-Konformität</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="accessibility-inclusion" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Inklusive Bildung unterstützen</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h3 class="h4 font-weight-bold mb-3">Lernmaterialien für alle gestalten</h3>
+                    <p class="text-secondary">Schaffen Sie barrierefreie Lernumgebungen mit Tools, die auf die Bedürfnisse jedes einzelnen Schülers eingehen. PDF24 hilft Ihnen, Inklusion im digitalen Klassenzimmer zu leben.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-universal-access text-primary mr-2"></i>Barrierefreie Lernmaterialien nach EU-Standards</li>
+                        <li class="mb-2"><i class="fas fa-volume-up text-primary mr-2"></i>Text-to-Speech Integration für Leseschwäche</li>
+                        <li class="mb-2"><i class="fas fa-search-plus text-primary mr-2"></i>Vergrößerte Schriften und hoher Kontrast</li>
+                        <li class="mb-2"><i class="fas fa-language text-primary mr-2"></i>Übersetzungs-Tools für mehrsprachige Klassen</li>
+                        <li class="mb-2"><i class="fas fa-sliders-h text-primary mr-2"></i>Anpassbare Layouts für individuelle Bedürfnisse</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 mb-4 d-flex justify-content-center align-items-center">
+                    <figure>
+                        <img src="./images/education-accessibility_inclusion-features.jpeg" alt="Piktogramme, die verschiedene Barrierefreiheitsfunktionen wie Text-to-Speech und hohes Kontrastverhältnis darstellen" width="640" height="480" class="img-fluid rounded shadow">
+                        <figcaption class="sr-only">Barrierefreiheit Features</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+           
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Was unsere Bildungspartner sagen</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4 shadow-sm h-100">
+                        <blockquote class="blockquote mb-0">
+                            <p class="mb-3">"PDF24 hat die Prüfungsvorbereitung und -durchführung an unserer Schule revolutioniert. Die Zeitersparnis ist enorm, und die Sicherheit der Daten gibt uns viel Vertrauen. Besonders schätzen wir den engagierten Support."</p>
+                            <footer class="blockquote-footer text-right">
+                                <cite title="Source Title">Dr. Lena Schmidt, Rektorin, Gymnasium Altes Postamt, Frankfurt</cite>
+                            </footer>
+                        </blockquote>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4 shadow-sm h-100">
+                        <blockquote class="blockquote mb-0">
+                            <p class="mb-3">"Unsere Lehrkräfte sind begeistert, wie einfach es ist, interaktive Arbeitsblätter zu erstellen und Schülerportfolios zu verwalten. PDF24 ist ein unverzichtbares Werkzeug für den modernen Unterricht geworden."</p>
+                            <footer class="blockquote-footer text-right">
+                                <cite title="Source Title">Herr Thomas Müller, IT-Leiter, August-Gaul-Realschule, Hanau</cite>
+                            </footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="education-cta" class="py-5 text-white text-center" style="background-color: var(--primary-dark);">
+        <div class="container">
+            <h2 class="display-4 font-weight-bold mb-4">Starten Sie Ihre digitale Transformation im Klassenzimmer</h2>
+            <p class="lead mb-5">Profitieren Sie von unseren speziellen Angeboten für Bildungseinrichtungen und geben Sie Ihren Lehrkräften und Schülern die Werkzeuge an die Hand, die sie für die Bildung der Zukunft benötigen.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card card-body h-100 shadow" style="background-color: var(--primary); color: white;">
+                        <h3 class="h5 font-weight-bold">30 Tage kostenlos testen</h3>
+                        <p>Für alle Bildungseinrichtungen – unverbindlich und vollumfänglich.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card card-body h-100 shadow" style="background-color: var(--primary); color: white;">
+                        <h3 class="h5 font-weight-bold">Spezielle Bildungspreise</h3>
+                        <p>Bis zu 70% Rabatt für Schulen und Universitäten.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card card-body h-100 shadow" style="background-color: var(--primary); color: white;">
+                        <h3 class="h5 font-weight-bold">Kostenlose Schulungen</h3>
+                        <p>Für Ihre Lehrkräfte und IT-Verantwortliche.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#contact" class="btn btn-lg btn-success mt-4 font-weight-bold" style="background-color: var(--accent); border-color: var(--accent);">Jetzt Kontakt aufnehmen</a>
+            <p class="mt-3 text-white-50">Alternativ: Rufen Sie uns an unter +49 69 90013456 oder schreiben Sie uns eine E-Mail an support@skriptumflow.de</p>
+        </div>
+    </section>
+</main><footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="mb-3">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i>
+                    PDF24
+                </h5>
+                <p class="text-muted">Professionelle PDF-Bearbeitung online. Sicher, schnell und DSGVO-konform aus Frankfurt am Main.</p>
+                <div class="mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Schillerstraße 4502, Suite 300<br>
+                        60313 Frankfurt am Main, Deutschland
+                    </small>
+                </div>
+                <div>
+                    <small class="text-muted">
+                        <i class="fas fa-phone mr-1"></i>
+                        +49 69 90013456
+                    </small><br>
+                    <small class="text-muted">
+                        <i class="fas fa-envelope mr-1"></i>
+                        support@skriptumflow.de
+                    </small>
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">PDF-Tools</h6>
+                <ul class="list-unstyled">
+                    <li><a href="pdf-merge.html" class="text-muted small hover-primary">Zusammenführen</a></li>
+                    <li><a href="pdf-signature.html" class="text-muted small hover-primary">Digital Signieren</a></li>
+                    <li><a href="pdf-rotate.html" class="text-muted small hover-primary">Seiten drehen</a></li>
+                    <li><a href="pdf-convert.html" class="text-muted small hover-primary">Konvertieren</a></li>
+                    <li><a href="pdf-ocr.html" class="text-muted small hover-primary">OCR-Erkennung</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Speziallösungen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="education-pdf.html" class="text-muted small hover-primary">Bildungsbereich</a></li>
+                    <li><a href="invoice-pdf.html" class="text-muted small hover-primary">Rechnungen</a></li>
+                    <li><a href="accessible-pdf.html" class="text-muted small hover-primary">Barrierefreiheit</a></li>
+                    <li><a href="cloud-storage.html" class="text-muted small hover-primary">Cloud-Integration</a></li>
+                    <li><a href="secure-pdf.html" class="text-muted small hover-primary">Datensicherheit</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Unternehmen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-muted small hover-primary">Über uns</a></li>
+                    <li><a href="contact.html" class="text-muted small hover-primary">Kontakt & Support</a></li>
+                    <li><a href="terms.html" class="text-muted small hover-primary">AGB</a></li>
+                    <li><a href="privacy.html" class="text-muted small hover-primary">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Vertrauen & Sicherheit</h6>
+                <div class="mb-3">
+                    <small class="text-muted d-block mb-1"><i class="fas fa-shield-alt text-success mr-1"></i> DSGVO-konform</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-lock text-success mr-1"></i> SSL-verschlüsselt</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-server text-success mr-1"></i> Server in Deutschland</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-clock text-success mr-1"></i> 24h Auto-Löschung</small>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-secondary">
+        
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p class="mb-0 small text-muted">
+                    © 2024 PDF24. Alle Rechte vorbehalten. 
+                    Entwickelt in Frankfurt am Main mit <i class="fas fa-heart text-danger"></i> für bessere PDF-Workflows.
+                </p>
+            </div>
+            <div class="col-md-4 text-md-right">
+                <small class="text-muted">Made in Germany</small>
+                <i class="fas fa-flag text-warning ml-1" style="font-size: 0.8rem;"></i>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="cookieConsent" class="position-fixed" style="bottom: 20px; left: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.95); border-radius: 8px; padding: 20px; display: none;">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between">
+            <div class="mb-3 mb-md-0 mr-md-3">
+                <small class="text-light">
+                    <i class="fas fa-cookie-bite text-warning mr-2"></i>
+                    Wir verwenden Cookies, um Ihnen die beste Erfahrung zu bieten. 
+                    <a href="privacy.html" class="text-primary">Mehr erfahren</a>
+                </small>
+            </div>
+            <div class="d-flex">
+                <button type="button" class="btn btn-sm btn-outline-light mr-2" onclick="acceptCookies()">Akzeptieren</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="declineCookies()">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<script>
+// Cookie Consent Management
+function showCookieConsent() {
+    if (!localStorage.getItem('cookieConsent')) {
+        document.getElementById('cookieConsent').style.display = 'block';
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookieConsent', 'accepted');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+function declineCookies() {
+    localStorage.setItem('cookieConsent', 'declined');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+// Show cookie consent on page load
+document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(showCookieConsent, 2000);
+});
+
+// Smooth scrolling for anchor links
+$('a[href^="#"]').on('click', function(event) {
+    var target = $(this.getAttribute('href'));
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: target.offset().top - 80
+        }, 1000);
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF24 PDF Editor – Einfach online PDF bearbeiten | Frankfurt</title>
+    <meta name="description" content="PDF online bearbeiten, zusammenführen, signieren und konvertieren. DSGVO-konforme PDF-Tools aus Frankfurt für Unternehmen und Privatnutzer.">
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+<body>
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-file-pdf text-primary mr-2" style="font-size: 1.5rem;"></i>
+            <span class="font-weight-bold text-dark">PDF24</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="toolsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        PDF-Tools
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="toolsDropdown">
+                        <a class="dropdown-item" href="pdf-merge.html"><i class="fas fa-object-group mr-2"></i>Zusammenführen</a>
+                        <a class="dropdown-item" href="pdf-signature.html"><i class="fas fa-signature mr-2"></i>Digital Signieren</a>
+                        <a class="dropdown-item" href="pdf-rotate.html"><i class="fas fa-redo mr-2"></i>Seiten drehen</a>
+                        <a class="dropdown-item" href="pdf-convert.html"><i class="fas fa-exchange-alt mr-2"></i>Konvertieren</a>
+                        <a class="dropdown-item" href="pdf-ocr.html"><i class="fas fa-eye mr-2"></i>OCR-Texterkennung</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="solutionsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Lösungen
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                        <a class="dropdown-item" href="education-pdf.html"><i class="fas fa-graduation-cap mr-2"></i>Bildungsbereich</a>
+                        <a class="dropdown-item" href="invoice-pdf.html"><i class="fas fa-receipt mr-2"></i>Rechnungen</a>
+                        <a class="dropdown-item" href="accessible-pdf.html"><i class="fas fa-universal-access mr-2"></i>Barrierefreiheit</a>
+                        <a class="dropdown-item" href="cloud-storage.html"><i class="fas fa-cloud mr-2"></i>Cloud-Integration</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="secure-pdf.html">Sicherheit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="about.html">Über uns</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="contact.html">Kontakt</a>
+                </li>
+                <li class="nav-item ml-lg-2">
+                    <a class="btn btn-primary px-4 py-2" href="index.html#upload">PDF bearbeiten</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header><main>
+    <style>
+        .primary-bg {
+            background-color: #0052CC;
+        }
+        .primary-text {
+            color: #0052CC;
+        }
+        .primary-light-bg {
+            background-color: #4C7AED;
+        }
+        .primary-dark-bg {
+            background-color: #003D99;
+        }
+        .secondary-bg {
+            background-color: #007A99;
+        }
+        .secondary-text {
+            color: #007A99;
+        }
+        .accent-bg {
+            background-color: #FF6B35;
+        }
+        .accent-text {
+            color: #FF6B35;
+        }
+        .bg-light-custom {
+            background-color: #F9FAFC;
+        }
+        .text-dark-custom {
+            color: #1E1E1E;
+        }
+        .text-secondary-custom {
+            color: #5A5A5A;
+        }
+        .btn-primary {
+            background-color: #0052CC;
+            border-color: #0052CC;
+        }
+        .btn-primary:hover {
+            background-color: #003D99;
+            border-color: #003D99;
+        }
+        .btn-outline-primary {
+            color: #0052CC;
+            border-color: #0052CC;
+        }
+        .btn-outline-primary:hover {
+            background-color: #0052CC;
+            color: #fff;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: #1E1E1E;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #F9FAFC 0%, white 100%);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('./images/index-hero-subtle-pattern.jpeg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.05;
+            z-index: 0;
+        }
+
+        .upload-area {
+            border: 3px dashed #0052CC;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease-in-out;
+        }
+        .upload-area:hover {
+            border-color: #003D99;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .upload-area input[type="file"] {
+            display: none;
+        }
+
+        .trust-bar-section {
+            background-color: #0052CC;
+            color: white;
+            padding: 30px 0;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 10px 0;
+        }
+        .trust-item i {
+            font-size: 1.8rem;
+            margin-right: 10px;
+            color: #FF6B35;
+        }
+        .trust-tooltip {
+            position: relative;
+            display: inline-block;
+        }
+
+        .tool-card {
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            border-radius: 10px;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+        .tool-card h4 {
+            color: #0052CC;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        .tool-card .icon-circle {
+            background-color: #E6F0F8; /* primary-light-bg with 20% opacity */
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            color: #0052CC;
+            margin-bottom: 15px;
+        }
+
+        .solution-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            position: relative;
+            overflow: hidden;
+        }
+        .solution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .solution-card .icon-lg {
+            font-size: 3rem;
+            color: #FF6B35;
+            margin-bottom: 20px;
+        }
+        .solution-card h3 {
+            color: #0052CC;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .solution-card p {
+            color: #5A5A5A;
+            margin-bottom: 20px;
+        }
+        .solution-card a {
+            color: #0052CC;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        .solution-card a:hover {
+            color: #003D99;
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+            padding: 20px 0;
+        }
+        .process-step .icon-circle {
+            width: 70px;
+            height: 70px;
+            background-color: #0052CC;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            margin: 0 auto 20px auto;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        .process-step h4 {
+            color: #0052CC;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .process-line {
+            position: absolute;
+            top: 55px;
+            left: 50%;
+            width: 100%;
+            height: 2px;
+            background-color: #E0E0E0;
+            z-index: -1;
+            transform: translateX(-50%);
+        }
+        @media (min-width: 768px) {
+            .process-line {
+                width: calc(100% - 90px); /* Adjust width to fit between circles */
+                left: 45px;
+                transform: none;
+            }
+            .process-step:last-child .process-line {
+                display: none;
+            }
+        }
+
+        .testimonial-card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            padding: 30px;
+            margin-bottom: 30px;
+            min-height: 250px; /* Ensure consistent height */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .testimonial-card .quote-icon {
+            font-size: 3rem;
+            color: #007A99; /* secondary color */
+            opacity: 0.1;
+            position: absolute;
+            top: 15px;
+            right: 20px;
+        }
+        .testimonial-card p {
+            font-style: italic;
+            color: #1E1E1E;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .testimonial-card .author {
+            font-weight: 700;
+            color: #0052CC;
+            margin-bottom: 5px;
+        }
+        .testimonial-card .role {
+            color: #5A5A5A;
+            font-size: 0.9rem;
+        }
+
+        .security-section {
+            background-color: #1E1E1E;
+            color: white;
+            padding: 80px 0;
+        }
+        .security-icon-box {
+            background-color: #333;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .security-icon-box i {
+            font-size: 3rem;
+            color: #10b981; /* Accent color from `overall_brand_feel` palette */
+            margin-bottom: 15px;
+        }
+        .security-icon-box h4 {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .security-icon-box p {
+            color: #f1f5f9; /* Text on dark from `overall_brand_feel` palette */
+            font-size: 0.95rem;
+        }
+
+        .resource-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+        .resource-card i {
+            font-size: 2.5rem;
+            color: #007A99;
+            margin-bottom: 15px;
+        }
+        .resource-card h5 {
+            color: #0052CC;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .resource-card p {
+            color: #5A5A5A;
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+        .resource-card .btn {
+            margin-top: 15px;
+        }
+    </style>
+
+    <section id="hero-with-upload-area" class="hero-section text-center position-relative">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 position-relative z-index-1">
+                    <h1 class="display-4 font-weight-bold text-dark mb-4 animated fadeInDown">
+                        Bearbeiten Sie PDF24 professionell online – ohne Installation
+                    </h1>
+                    <p class="lead text-secondary-custom mb-5 animated fadeInUp" style="animation-delay: 0.2s;">
+                        PDF24 macht PDF-Bearbeitung so einfach wie nie zuvor, dabei sicher und DSGVO-konform. <br class="d-none d-md-inline">Ihre Dokumente werden nach 24 Stunden unwiederbringlich gelöscht.
+                    </p>
+                    <div class="upload-area mb-5 animated zoomIn" id="upload" style="animation-delay: 0.4s;">
+                        <i class="fas fa-cloud-upload-alt display-3 primary-text mb-4"></i>
+                        <p class="lead text-dark-custom mb-3">Ziehen Sie Ihre PDF-Dateien hierher oder</p>
+                        <label for="file-upload" class="btn btn-primary btn-lg custom-file-upload">
+                            <i class="fas fa-folder-open mr-2"></i> PDF auswählen
+                        </label>
+                        <input id="file-upload" type="file" accept=".pdf" onchange="handleFileUpload(event)"/>
+                        <p class="text-secondary-custom mt-3">Unterstützte Formate: PDF, max. 50 MB.</p>
+                    </div>
+                    <a href="#core-tools-showcase" class="btn btn-outline-primary btn-lg px-5 py-3 animated fadeInUp" style="animation-delay: 0.6s;">
+                        Funktionen entdecken <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trust-indicators-bar" class="trust-bar-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-3 col-sm-6 mb-3 mb-md-0 trust-item animated fadeIn" style="animation-delay: 0.1s;">
+                    <i class="fas fa-lock" data-toggle="tooltip" data-placement="top" title="Ihre Daten sind durch modernste Verschlüsselung gesichert."></i>
+                    <span class="trust-tooltip">DSGVO-konform & sicher</span>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3 mb-md-0 trust-item animated fadeIn" style="animation-delay: 0.2s;">
+                    <i class="fas fa-users" data-toggle="tooltip" data-placement="top" title="Über 100.000 Nutzer vertrauen täglich PDF24."></i>
+                    <span class="trust-tooltip">Über 100.000 Nutzer weltweit</span>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3 mb-md-0 trust-item animated fadeIn" style="animation-delay: 0.3s;">
+                    <i class="fas fa-shield-alt" data-toggle="tooltip" data-placement="top" title="Dateien werden automatisch nach 24 Stunden gelöscht."></i>
+                    <span class="trust-tooltip">Automatische Löschung</span>
+                </div>
+                <div class="col-md-3 col-sm-6 trust-item animated fadeIn" style="animation-delay: 0.4s;">
+                    <i class="fas fa-flag-germany" data-toggle="tooltip" data-placement="top" title="Entwickelt und gehostet in Deutschland nach höchsten Datenschutzstandards."></i>
+                    <span class="trust-tooltip">Made in Germany</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="core-tools-showcase" class="py-5 py-lg-7 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-dark-custom mb-3 animated fadeInDown">Alle PDF-Tools, die Sie brauchen</h2>
+                <p class="lead text-secondary-custom animated fadeInUp" style="animation-delay: 0.2s;">
+                    Effiziente Lösungen für Ihre Dokumentenverwaltung – alles an einem Ort.
+                </p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-4 animated zoomIn" style="animation-delay: 0.1s;">
+                    <div class="card tool-card border-0 text-center">
+                        <div class="icon-circle mx-auto"><i class="fas fa-object-group"></i></div>
+                        <h4 class="card-title">PDF Zusammenführen</h4>
+                        <p class="card-text text-secondary-custom">Kombinieren Sie mehrere PDF24 zu einem einzigen Dokument.</p>
+                        <a href="pdf-merge.html" class="btn btn-outline-primary btn-sm mt-auto">Starten <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4 animated zoomIn" style="animation-delay: 0.2s;">
+                    <div class="card tool-card border-0 text-center">
+                        <div class="icon-circle mx-auto"><i class="fas fa-signature"></i></div>
+                        <h4 class="card-title">Digital Signieren</h4>
+                        <p class="card-text text-secondary-custom">Fügen Sie rechtsgültige digitale Unterschriften hinzu.</p>
+                        <a href="pdf-signature.html" class="btn btn-outline-primary btn-sm mt-auto">Starten <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4 animated zoomIn" style="animation-delay: 0.3s;">
+                    <div class="card tool-card border-0 text-center">
+                        <div class="icon-circle mx-auto"><i class="fas fa-redo"></i></div>
+                        <h4 class="card-title">Seiten drehen</h4>
+                        <p class="card-text text-secondary-custom">Richten Sie Seiten präzise aus oder ändern Sie die Ausrichtung.</p>
+                        <a href="pdf-rotate.html" class="btn btn-outline-primary btn-sm mt-auto">Starten <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4 animated zoomIn" style="animation-delay: 0.4s;">
+                    <div class="card tool-card border-0 text-center">
+                        <div class="icon-circle mx-auto"><i class="fas fa-exchange-alt"></i></div>
+                        <h4 class="card-title">PDF Konvertieren</h4>
+                        <p class="card-text text-secondary-custom">Wandeln Sie PDF24 in andere Formate und umgekehrt.</p>
+                        <a href="pdf-convert.html" class="btn btn-outline-primary btn-sm mt-auto">Starten <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4 animated zoomIn" style="animation-delay: 0.5s;">
+                    <div class="card tool-card border-0 text-center">
+                        <div class="icon-circle mx-auto"><i class="fas fa-eye"></i></div>
+                        <h4 class="card-title">OCR-Texterkennung</h4>
+                        <p class="card-text text-secondary-custom">Machen Sie gescannte Dokumente durchsuchbar und bearbeitbar.</p>
+                        <a href="pdf-ocr.html" class="btn btn-outline-primary btn-sm mt-auto">Starten <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 mb-4 animated zoomIn" style="animation-delay: 0.6s;">
+                    <div class="card tool-card border-0 text-center">
+                        <div class="icon-circle mx-auto"><i class="fas fa-compress-alt"></i></div>
+                        <h4 class="card-title">PDF Komprimieren</h4>
+                        <p class="card-text text-secondary-custom">Reduzieren Sie die Dateigröße von PDF24 ohne Qualitätsverlust.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-auto">Starten <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specialized-solutions" class="py-5 py-lg-7">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-dark-custom mb-3 animated fadeInDown">Speziallösungen für Ihre Anforderungen</h2>
+                <p class="lead text-secondary-custom animated fadeInUp" style="animation-delay: 0.2s;">
+                    Von der Bildung bis zur Buchhaltung – maßgeschneiderte PDF-Workflows.
+                </p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4 animated fadeInLeft" style="animation-delay: 0.1s;">
+                    <div class="solution-card">
+                        <i class="fas fa-graduation-cap icon-lg"></i>
+                        <h3>Bildungsbereich</h3>
+                        <p>Kostenlose Tools und spezielle Funktionen für Schulen, Universitäten und Lehrkräfte, um den digitalen Unterricht zu optimieren.</p>
+                        <a href="education-pdf.html">Mehr erfahren <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4 animated fadeInRight" style="animation-delay: 0.2s;">
+                    <div class="solution-card">
+                        <i class="fas fa-receipt icon-lg"></i>
+                        <h3>Rechnungsverarbeitung</h3>
+                        <p>Automatisieren Sie die Erfassung und digitale Signatur von Rechnungen für eine effiziente Buchhaltung und geringeren Papierverbrauch.</p>
+                        <a href="invoice-pdf.html">Mehr erfahren <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4 animated fadeInLeft" style="animation-delay: 0.3s;">
+                    <div class="solution-card">
+                        <i class="fas fa-universal-access icon-lg"></i>
+                        <h3>Barrierefreie PDF24</h3>
+                        <p>Erstellen Sie barrierefreie Dokumente nach EU-Standard (EN 301 549), um Inhalte für alle Nutzer zugänglich zu machen.</p>
+                        <a href="accessible-pdf.html">Mehr erfahren <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4 animated fadeInRight" style="animation-delay: 0.4s;">
+                    <div class="solution-card">
+                        <i class="fas fa-cloud icon-lg"></i>
+                        <h3>Cloud-Integration</h3>
+                        <p>Nahtlose Integration mit gängigen Cloud-Speicherdiensten für direkten Import und Export Ihrer Dokumente.</p>
+                        <a href="cloud-storage.html">Mehr erfahren <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process-workflow" class="py-5 py-lg-7 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-dark-custom mb-3 animated fadeInDown">So einfach geht's: In 3 Schritten zum fertigen PDF</h2>
+                <p class="lead text-secondary-custom animated fadeInUp" style="animation-delay: 0.2s;">
+                    Schnell, intuitiv und in wenigen Augenblicken erledigt.
+                </p>
+            </div>
+            <div class="row d-flex justify-content-center align-items-stretch">
+                <div class="col-md-4 process-step animated fadeIn" style="animation-delay: 0.1s;">
+                    <div class="icon-circle">1</div>
+                    <h4>PDF hochladen</h4>
+                    <p class="text-secondary-custom">Wählen Sie Ihre PDF-Datei von Ihrem Gerät oder ziehen Sie sie per Drag & Drop in den Upload-Bereich.</p>
+                    <div class="d-none d-md-block process-line"></div>
+                </div>
+                <div class="col-md-4 process-step animated fadeIn" style="animation-delay: 0.3s;">
+                    <div class="icon-circle">2</div>
+                    <h4>Bearbeitung auswählen</h4>
+                    <p class="text-secondary-custom">Wählen Sie eine der verfügbaren Funktionen und wenden Sie die gewünschten Änderungen an.</p>
+                    <div class="d-none d-md-block process-line"></div>
+                </div>
+                <div class="col-md-4 process-step animated fadeIn" style="animation-delay: 0.5s;">
+                    <div class="icon-circle">3</div>
+                    <h4>PDF herunterladen</h4>
+                    <p class="text-secondary-custom">Laden Sie Ihr bearbeitetes Dokument schnell und sicher auf Ihr Gerät herunter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="customer-testimonials" class="py-5 py-lg-7">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-dark-custom mb-3 animated fadeInDown">Das sagen unsere Nutzer</h2>
+                <p class="lead text-secondary-custom animated fadeInUp" style="animation-delay: 0.2s;">
+                    Vertrauen, auf das wir stolz sind.
+                </p>
+                <figure>
+                    <img src="./images/index-testimonials-hero.jpeg" alt="Team of PDF24 collaborating efficiently on documents, representing user satisfaction and trust." class="img-fluid rounded shadow-lg animated zoomIn" width="800" height="450">
+                    <figcaption class="text-center text-secondary-custom mt-3">Ein Blick hinter die Kulissen: Unsere Experten bei PDF24, die täglich an Ihrer Zufriedenheit arbeiten.</figcaption>
+                </figure>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4 animated fadeInLeft" style="animation-delay: 0.1s;">
+                    <div class="card testimonial-card border-0 position-relative">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <p>"PDF24 hat unsere täglichen Arbeitsabläufe erheblich vereinfacht. Die digitale Signaturfunktion ist ein Game-Changer für unsere Anwaltskanzlei. Absolut DSGVO-konform und zuverlässig!"</p>
+                        <div class="author">Dr. Leon Hofmann</div>
+                        <div class="role">Rechtsanwalt & Partner, Kanzlei Hofmann & Keller, Frankfurt</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 animated fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="card testimonial-card border-0 position-relative">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <p>"Als Schulleiterin schätze ich die unkomplizierte Handhabung der PDF-Tools von PDF24. Das Erstellen und Verteilen von Lehrmaterialien ist jetzt viel einfacher und sicherer. Ein echtes Plus für den digitalen Unterricht."</p>
+                        <div class="author">Susanne Müller</div>
+                        <div class="role">Schulleiterin, Goethe-Gymnasium, Wiesbaden</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 animated fadeInRight" style="animation-delay: 0.3s;">
+                    <div class="card testimonial-card border-0 position-relative">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <p>"Wir nutzen PDF24 für unsere Rechnungsbearbeitung und sind begeistert von der Effizienz, die es uns bringt. Die OCR-Texterkennung ist präzise, und die automatische Löschung gibt uns Sicherheit. Sehr empfehlenswert!"</p>
+                        <div class="author">Markus Schmidt</div>
+                        <div class="role">Finanzleiter, TechSolutions GmbH, München</div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 mb-4 animated fadeInLeft" style="animation-delay: 0.4s;">
+                    <div class="card testimonial-card border-0 position-relative">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <p>"Die Möglichkeit, barrierefreie PDF24 zu erstellen, ist für unsere Stiftung von immenser Bedeutung. PDF24 ermöglicht es uns, unsere Dokumente wirklich für alle Menschen zugänglich zu machen – einfach und schnell."</p>
+                        <div class="author">Anna Schulz</div>
+                        <div class="role">Projektleiterin, Inklusion Jetzt! e.V., Berlin</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 animated fadeInUp" style="animation-delay: 0.5s;">
+                    <div class="card testimonial-card border-0 position-relative">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <p>"Als Freelancer brauche ich schnelle und unkomplizierte Lösungen. PDF24 ist perfekt dafür. Keine Registrierung, keine versteckten Kosten, einfach PDF hochladen, drehen, zusammenführen und fertig. Genau, was ich brauche."</p>
+                        <div class="author">Tim Bergmann</div>
+                        <div class="role">Freiberufler, Webdesigner, Hamburg</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 animated fadeInRight" style="animation-delay: 0.6s;">
+                    <div class="card testimonial-card border-0 position-relative">
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <p>"Die Sicherheit meiner Dokumente ist mir extrem wichtig. Zu wissen, dass PDF24 in Deutschland entwickelt wurde und meine Dateien nach 24 Stunden gelöscht werden, beruhigt mich vollkommen. Top-Service!"</p>
+                        <div class="author">Julia Wagner</div>
+                        <div class="role">Geschäftsführerin, Praxis Wagner, Köln</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="security-focus" class="security-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-white mb-3 animated fadeInDown">Ihre Daten sind bei uns sicher</h2>
+                <p class="lead text-white-50 animated fadeInUp" style="animation-delay: 0.2s;">
+                    Vertrauen ist gut, Kontrolle ist besser. Wir garantieren höchste Sicherheitsstandards.
+                </p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4 animated fadeIn" style="animation-delay: 0.1s;">
+                    <div class="security-icon-box">
+                        <i class="fas fa-gavel"></i>
+                        <h4>DSGVO-konform</h4>
+                        <p>Ihre Daten werden streng nach deutschen und europäischen Datenschutzstandards verarbeitet.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animated fadeIn" style="animation-delay: 0.2s;">
+                    <div class="security-icon-box">
+                        <i class="fas fa-lock"></i>
+                        <h4>256-Bit SSL-Verschlüsselung</h4>
+                        <p>Alle Übertragungen sind mit modernster End-to-End-Verschlüsselung geschützt.</p>
+                    </div>
+
+            </div>
+			
+			<div class="col-md-4 mb-4 animated fadeIn" style="animation-delay: 0.3s;">
+                    <div class="security-icon-box">
+                        <i class="fas fa-eraser"></i>
+                        <h4>Automatische Löschung</h4>
+                        <p>Ihre Dateien werden nach 24 Stunden unwiderruflich von unseren Servern gelöscht.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animated fadeIn" style="animation-delay: 0.4s;">
+                    <div class="security-icon-box">
+                        <i class="fas fa-server"></i>
+                        <h4>Server in Deutschland</h4>
+                        <p>Wir verarbeiten Ihre Dokumente ausschließlich auf Servern in Deutschland.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animated fadeIn" style="animation-delay: 0.5s;">
+                    <div class="security-icon-box">
+                        <i class="fas fa-user-secret"></i>
+                        <h4>Keine Registrierung</h4>
+                        <p>Nutzen Sie PDF24 sofort und anonym – ohne die Notwendigkeit einer Registrierung.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 animated fadeIn" style="animation-delay: 0.6s;">
+                    <div class="security-icon-box">
+                        <i class="fas fa-check-double"></i>
+                        <h4>Zertifizierte Sicherheit</h4>
+                        <p>Regelmäßige Sicherheitsaudits und strenge interne Richtlinien sorgen für maximale Sicherheit.</p>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="faq-section" class="py-5 py-lg-7 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-dark-custom mb-3 animated fadeInDown">Häufig gestellte Fragen</h2>
+                <p class="lead text-secondary-custom animated fadeInUp" style="animation-delay: 0.2s;">
+                    Schnelle Antworten auf Ihre wichtigsten Fragen.
+                </p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="faqAccordion">
+                        <div class="card mb-3 border-0 shadow-sm animated fadeIn" style="animation-delay: 0.1s;">
+                            <div class="card-header bg-white" id="headingOne">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link btn-block text-left text-dark-custom font-weight-bold collapsed" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        Ist die Nutzung von PDF24 wirklich kostenlos?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#faqAccordion">
+                                <div class="card-body text-secondary-custom">
+                                    Ja, alle grundlegenden Funktionen von PDF24, wie das Zusammenführen, Drehen und Signieren von PDF24 sowie das Komprimieren und Konvertieren, sind komplett kostenfrei und ohne Einschränkungen nutzbar. Wir bieten optionale Premium-Funktionen für fortgeschrittene Anwendungsfälle, die jedoch klar gekennzeichnet sind.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3 border-0 shadow-sm animated fadeIn" style="animation-delay: 0.2s;">
+                            <div class="card-header bg-white" id="headingTwo">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link btn-block text-left text-dark-custom font-weight-bold collapsed" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Wie sicher sind meine Dokumente bei PDF24?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#faqAccordion">
+                                <div class="card-body text-secondary-custom">
+                                    Ihre Sicherheit hat für uns höchste Priorität. Alle Dateiuploads und -downloads sind mit 256-Bit-SSL-Verschlüsselung gesichert. Ihre hochgeladenen Dokumente werden nach 24 Stunden automatisch und unwiderruflich von unseren Servern in Deutschland gelöscht. Wir halten uns strikt an die Datenschutz-Grundverordnung (DSGVO).
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3 border-0 shadow-sm animated fadeIn" style="animation-delay: 0.3s;">
+                            <div class="card-header bg-white" id="headingThree">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link btn-block text-left text-dark-custom font-weight-bold collapsed" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        Welche Dateiformate werden unterstützt?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#faqAccordion">
+                                <div class="card-body text-secondary-custom">
+                                    PDF24 ist primär auf die Bearbeitung von PDF-Dateien spezialisiert. Für die Konvertierungsfunktionen unterstützen wir den Import und Export verschiedener Formate wie DOCX, XLSX, JPG, PNG, TXT und HTML. Details zu den jeweiligen Konvertierungsoptionen finden Sie auf der entsprechenden Tool-Seite.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3 border-0 shadow-sm animated fadeIn" style="animation-delay: 0.4s;">
+                            <div class="card-header bg-white" id="headingFour">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link btn-block text-left text-dark-custom font-weight-bold collapsed" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                        Benötige ich eine Registrierung, um die Tools zu nutzen?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#faqAccordion">
+                                <div class="card-body text-secondary-custom">
+                                    Nein, bei PDF24 ist keine Registrierung, Anmeldung oder Software-Installation erforderlich. Sie können sofort mit der Bearbeitung Ihrer PDF24 beginnen. Dies gewährleistet maximale Anonymität und reduziert den Aufwand für Sie.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3 border-0 shadow-sm animated fadeIn" style="animation-delay: 0.5s;">
+                            <div class="card-header bg-white" id="headingFive">
+                                <h5 class="mb-0">
+                                    <button class="btn btn-link btn-block text-left text-dark-custom font-weight-bold collapsed" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                        Wo werden die Daten verarbeitet?
+                                    </button>
+                                </h5>
+                            </div>
+                            <div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#faqAccordion">
+                                <div class="card-body text-secondary-custom">
+                                    Die gesamte Datenverarbeitung, inklusive Dateiupload und Bearbeitung, erfolgt ausschließlich auf hochsicheren Servern, die sich physisch in Deutschland befinden. Dies stellt die Einhaltung strengster deutscher und europäischer Datenschutzgesetze sicher.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="company-expertise" class="py-5 py-lg-7">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 animated fadeInLeft">
+                    <h2 class="font-weight-bold text-dark-custom mb-3">Über PDF24 - Made in Frankfurt</h2>
+                    <p class="lead text-secondary-custom mb-4">Wir sind ein Team aus PDF-Experten und Datenschutz-Spezialisten, die sich der Mission verschrieben haben, professionelle PDF-Bearbeitung für jedermann zugänglich zu machen – sicher, effizient und benutzerfreundlich.</p>
+                    <ul class="list-unstyled text-secondary-custom mb-4">
+                        <li class="mb-2"><i class="fas fa-check-circle primary-text mr-2"></i>Entwickelt im Herzen des deutschen Finanzzentrums</li>
+                        <li class="mb-2"><i class="fas fa-check-circle primary-text mr-2"></i>Über 100.000 monatlich aktive Nutzer weltweit</li>
+                        <li class="mb-2"><i class="fas fa-check-circle primary-text mr-2"></i>Kontinuierliche Innovation durch Nutzerfeedback</li>
+                        <li class="mb-2"><i class="fas fa-check-circle primary-text mr-2"></i>Engagement für Barrierefreiheit und Inklusion</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary btn-lg">Unsere Geschichte <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                <div class="col-lg-6 animated fadeInRight">
+                    <figure>
+                        <img src="./images/index-company-expertise-team.jpeg" alt="Team von PDF24 bei der Besprechung in einem modernen Büro in Frankfurt am Main." class="img-fluid rounded shadow-lg" width="700" height="470">
+                        <figcaption class="text-center text-secondary-custom mt-3">Unser engagiertes Team in Frankfurt, das sich für Ihre digitale Dokumentenverwaltung einsetzt.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources-and-tools" class="py-5 py-lg-7 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold text-dark-custom mb-3 animated fadeInDown">Weitere nützliche Ressourcen</h2>
+                <p class="lead text-secondary-custom animated fadeInUp" style="animation-delay: 0.2s;">
+                    Erweitern Sie Ihr Wissen und optimieren Sie Ihren Workflow.
+                </p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4 animated zoomIn" style="animation-delay: 0.1s;">
+                    <div class="resource-card text-center">
+                        <div class="w-100 text-left"><i class="fas fa-blog"></i></div>
+                        <h5 class="text-left w-100">PDF-Best-Practices Blog</h5>
+                        <p class="text-left w-100">Lesen Sie unsere Artikel zu effizienter PDF-Nutzung und Datenschutztipps.</p>
+                        <a href="blog.html" class="btn btn-outline-secondary mt-auto">Zum Blog <i class="fas fa-external-link-alt ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 animated zoomIn" style="animation-delay: 0.2s;">
+                    <div class="resource-card text-center">
+                        <div class="w-100 text-left"><i class="fas fa-book-open"></i></div>
+                        <h5 class="text-left w-100">Leitfaden: Barrierefreie PDF24</h5>
+                        <p class="text-left w-100">Ein umfassender Guide zur Erstellung von PDF24, die für alle zugänglich sind.</p>
+                        <a href="guides/barrierefreiheit.pdf" class="btn btn-outline-secondary mt-auto" download>Herunterladen <i class="fas fa-download ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 animated zoomIn" style="animation-delay: 0.3s;">
+                    <div class="resource-card text-center">
+                        <div class="w-100 text-left"><i class="fas fa-code"></i></div>
+                        <h5 class="text-left w-100">API-Dokumentation</h5>
+                        <p class="text-left w-100">Integrieren Sie unsere leistungsstarken PDF-Funktionen in Ihre Anwendungen.</p>
+                        <a href="api-docs.html" class="btn btn-outline-secondary mt-auto">Zur API-Doku <i class="fas fa-external-link-alt ml-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="final-cta-section" class="py-5 py-lg-7 primary-bg text-white text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="font-weight-bold mb-4 animated fadeInDown">Starten Sie jetzt mit Ihrer PDF-Bearbeitung</h2>
+                    <p class="lead mb-5 animated fadeInUp" style="animation-delay: 0.2s;">
+                        Kostenlos, ohne Registrierung und mit höchster Sicherheit – Ihr Partner für digitale Dokumente.
+                    </p>
+                    <a href="#upload" class="btn btn-accent btn-lg px-5 py-3 shadow animated zoomIn" style="animation-delay: 0.4s;">
+                        PDF jetzt kostenlos bearbeiten <i class="fas fa-upload ml-2"></i>
+                    </a>
+                    <div class="mt-4 mb-3 text-white-50 animated fadeInUp" style="animation-delay: 0.6s;">Oder kontaktieren Sie uns:</div>
+                    <div class="d-flex justify-content-center align-items-center flex-wrap animated fadeInUp" style="animation-delay: 0.8s;">
+                        <a href="mailto:support@skriptumflow.de" class="btn btn-outline-light mx-2 mb-2"><i class="fas fa-envelope mr-2"></i>E-Mail</a>
+                        <a href="tel:+496990013456" class="btn btn-outline-light mx-2 mb-2"><i class="fas fa-phone mr-2"></i>+49 69 90013456</a>
+                        <a href="contact.html" class="btn btn-outline-light mx-2 mb-2"><i class="fas fa-question-circle mr-2"></i>Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main><footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="mb-3">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i>
+                    PDF24
+                </h5>
+                <p class="text-muted">Professionelle PDF-Bearbeitung online. Sicher, schnell und DSGVO-konform aus Frankfurt am Main.</p>
+                <div class="mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Schillerstraße 4502, Suite 300<br>
+                        60313 Frankfurt am Main, Deutschland
+                    </small>
+                </div>
+                <div>
+                    <small class="text-muted">
+                        <i class="fas fa-phone mr-1"></i>
+                        +49 69 90013456
+                    </small><br>
+                    <small class="text-muted">
+                        <i class="fas fa-envelope mr-1"></i>
+                        support@skriptumflow.de
+                    </small>
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">PDF-Tools</h6>
+                <ul class="list-unstyled">
+                    <li><a href="pdf-merge.html" class="text-muted small hover-primary">Zusammenführen</a></li>
+                    <li><a href="pdf-signature.html" class="text-muted small hover-primary">Digital Signieren</a></li>
+                    <li><a href="pdf-rotate.html" class="text-muted small hover-primary">Seiten drehen</a></li>
+                    <li><a href="pdf-convert.html" class="text-muted small hover-primary">Konvertieren</a></li>
+                    <li><a href="pdf-ocr.html" class="text-muted small hover-primary">OCR-Erkennung</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Speziallösungen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="education-pdf.html" class="text-muted small hover-primary">Bildungsbereich</a></li>
+                    <li><a href="invoice-pdf.html" class="text-muted small hover-primary">Rechnungen</a></li>
+                    <li><a href="accessible-pdf.html" class="text-muted small hover-primary">Barrierefreiheit</a></li>
+                    <li><a href="cloud-storage.html" class="text-muted small hover-primary">Cloud-Integration</a></li>
+                    <li><a href="secure-pdf.html" class="text-muted small hover-primary">Datensicherheit</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Unternehmen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-muted small hover-primary">Über uns</a></li>
+                    <li><a href="contact.html" class="text-muted small hover-primary">Kontakt & Support</a></li>
+                    <li><a href="terms.html" class="text-muted small hover-primary">AGB</a></li>
+                    <li><a href="privacy.html" class="text-muted small hover-primary">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Vertrauen & Sicherheit</h6>
+                <div class="mb-3">
+                    <small class="text-muted d-block mb-1"><i class="fas fa-shield-alt text-success mr-1"></i> DSGVO-konform</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-lock text-success mr-1"></i> SSL-verschlüsselt</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-server text-success mr-1"></i> Server in Deutschland</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-clock text-success mr-1"></i> 24h Auto-Löschung</small>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-secondary">
+        
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p class="mb-0 small text-muted">
+                    © 2024 PDF24. Alle Rechte vorbehalten. 
+                    Entwickelt in Frankfurt am Main mit <i class="fas fa-heart text-danger"></i> für bessere PDF-Workflows.
+                </p>
+            </div>
+            <div class="col-md-4 text-md-right">
+                <small class="text-muted">Made in Germany</small>
+                <i class="fas fa-flag text-warning ml-1" style="font-size: 0.8rem;"></i>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="cookieConsent" class="position-fixed" style="bottom: 20px; left: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.95); border-radius: 8px; padding: 20px; display: none;">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between">
+            <div class="mb-3 mb-md-0 mr-md-3">
+                <small class="text-light">
+                    <i class="fas fa-cookie-bite text-warning mr-2"></i>
+                    Wir verwenden Cookies, um Ihnen die beste Erfahrung zu bieten. 
+                    <a href="privacy.html" class="text-primary">Mehr erfahren</a>
+                </small>
+            </div>
+            <div class="d-flex">
+                <button type="button" class="btn btn-sm btn-outline-light mr-2" onclick="acceptCookies()">Akzeptieren</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="declineCookies()">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<script>
+// Cookie Consent Management
+function showCookieConsent() {
+    if (!localStorage.getItem('cookieConsent')) {
+        document.getElementById('cookieConsent').style.display = 'block';
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookieConsent', 'accepted');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+function declineCookies() {
+    localStorage.setItem('cookieConsent', 'declined');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+// Show cookie consent on page load
+document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(showCookieConsent, 2000);
+});
+
+// Smooth scrolling for anchor links
+$('a[href^="#"]').on('click', function(event) {
+    var target = $(this.getAttribute('href'));
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: target.offset().top - 80
+        }, 1000);
+    }
+});
+</script>
+
+</body>
+</html>

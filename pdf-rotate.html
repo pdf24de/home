@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF drehen – Seiten korrekt anordnen und speichern | PDF24</title>
+    <meta name="description" content="Drehen Sie PDF-Seiten nach Bedarf, um Ihr Dokument optimal zu präsentieren und Fehler zu beheben. PDF24 bearbeitet Ihre Dateien ohne Qualitätsverlust.">
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+<body>
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-file-pdf text-primary mr-2" style="font-size: 1.5rem;"></i>
+            <span class="font-weight-bold text-dark">PDF24</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="toolsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        PDF-Tools
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="toolsDropdown">
+                        <a class="dropdown-item" href="pdf-merge.html"><i class="fas fa-object-group mr-2"></i>Zusammenführen</a>
+                        <a class="dropdown-item" href="pdf-signature.html"><i class="fas fa-signature mr-2"></i>Digital Signieren</a>
+                        <a class="dropdown-item" href="pdf-rotate.html"><i class="fas fa-redo mr-2"></i>Seiten drehen</a>
+                        <a class="dropdown-item" href="pdf-convert.html"><i class="fas fa-exchange-alt mr-2"></i>Konvertieren</a>
+                        <a class="dropdown-item" href="pdf-ocr.html"><i class="fas fa-eye mr-2"></i>OCR-Texterkennung</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="solutionsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Lösungen
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                        <a class="dropdown-item" href="education-pdf.html"><i class="fas fa-graduation-cap mr-2"></i>Bildungsbereich</a>
+                        <a class="dropdown-item" href="invoice-pdf.html"><i class="fas fa-receipt mr-2"></i>Rechnungen</a>
+                        <a class="dropdown-item" href="accessible-pdf.html"><i class="fas fa-universal-access mr-2"></i>Barrierefreiheit</a>
+                        <a class="dropdown-item" href="cloud-storage.html"><i class="fas fa-cloud mr-2"></i>Cloud-Integration</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="secure-pdf.html">Sicherheit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="about.html">Über uns</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="contact.html">Kontakt</a>
+                </li>
+                <li class="nav-item ml-lg-2">
+                    <a class="btn btn-primary px-4 py-2" href="index.html#upload">PDF bearbeiten</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+<main class="container py-5">
+    <section class="hero-rotation-interface text-center mb-5">
+        <div class="jumbotron bg-light rounded shadow-sm py-5">
+            <h1 class="display-4 text-primary">PDF-Seiten professionell drehen</h1>
+            <p class="lead text-secondary">Korrigieren Sie falsch ausgerichtete PDF-Seiten in Sekunden – ohne
+                Qualitätsverlust oder komplizierte Software.</p>
+            <p class="mb-4">Unser PDF-Rotation-Tool macht die Korrektur von Seitenausrichtungen kinderleicht und
+                professionell.</p>
+            <figure class="figure mb-4">
+                <img src="./images/pdf-rotate-hero-interface.jpeg" class="img-fluid rounded shadow" alt="Interaktive Benutzeroberfläche zur Seitenrotation eines PDF-Dokuments mit Vorschau und Steuerelementen" width="800" height="450">
+                <figcaption class="figure-caption mt-2">Interaktive Seitenvorschau mit intuitiven Rotation-Buttons. Drehen
+                    Sie einzelne Seiten oder das ganze Dokument mit einem Klick.</figcaption>
+            </figure>
+            <div class="row justify-content-center text-left py-3">
+                <div class="col-md-8">
+                    <ul class="list-unstyled text-dark">
+                        <li class="my-2"><i class="fas fa-check-circle text-accent mr-2"></i>Einzelne Seiten oder
+                            ganze Dokumente schnell drehen
+                        </li>
+                        <li class="my-2"><i class="fas fa-check-circle text-accent mr-2"></i>Präzise 90°, 180° und
+                            270° Rotation in beide Richtungen
+                        </li>
+                        <li class="my-2"><i class="fas fa-check-circle text-accent mr-2"></i>Müheloses Rückgängigmachen
+                            oder Wiederherstellen von Änderungen
+                        </li>
+                        <li class="my-2"><i class="fas fa-check-circle text-accent mr-2"></i>Sofortiger Download der
+                            bearbeiteten PDF-Datei
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <a href="#upload" class="btn btn-primary btn-lg mt-3"><i class="fas fa-redo mr-2"></i>PDF-Seiten jetzt
+                drehen</a>
+        </div>
+    </section>
+
+    <section id="common-scenarios" class="py-5">
+        <h2 class="text-center text-dark mb-4">Typische Anwendungsfälle</h2>
+        <p class="text-center text-secondary mb-5">Unser Rotation-Tool hilft Ihnen, die häufigsten Ausrichtungsprobleme
+            schnell und effizient zu beheben.</p>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./images/pdf-rotate-scenarios-scanned.jpeg" class="card-img-top" alt="Gescannte Dokumente mit falscher Orientierung auf einem Schreibtisch" width="640" height="360">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Gescannte Dokumente korrigieren</h5>
+                        <p class="card-text text-secondary">Scans landen oft verdreht. Korrigieren Sie sie im Handumdrehen
+                            für eine perfekte Ansicht und Archivierung.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./images/pdf-rotate-scenarios-landscape.jpeg" class="card-img-top" alt="Ein PDF-Dokument mit vertikal und horizontal ausgerichteten Seiten, die korrigiert werden müssen" width="640" height="360">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Querformat-Seiten anpassen</h5>
+                        <p class="card-text text-secondary">In Präsentationen oder Berichten kann eine falsch integrierte
+                            Querformat-Seite den Lesefluss stören. Passen Sie diese nahtlos an.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./images/pdf-rotate-scenarios-presentation.jpeg" class="card-img-top" alt="Eine digitale Präsentationsfolie, die aus der richtigen Perspektive gedreht wird" width="640" height="360">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Präsentationen optimieren</h5>
+                        <p class="card-text text-secondary">Stellen Sie sicher, dass jede Folie Ihrer Präsentation
+                            korrekt ausgerichtet ist, bevor Sie sie teilen oder drucken.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./images/pdf-rotate-scenarios-archive.jpeg" class="card-img-top" alt="Digitale Dokumentenablage mit korrekt ausgerichteten PDF-Dateien" width="640" height="360">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Archivierung und Lesbarkeit</h5>
+                        <p class="card-text text-secondary">Eine einheitliche Ausrichtung ist entscheidend für effiziente
+                            digitale Archivierung und bequeme Lesbarkeit auf jedem Gerät.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="smart-features" class="bg-light py-5">
+        <h2 class="text-center text-dark mb-4">Intelligente Rotation-Features</h2>
+        <p class="text-center text-secondary mb-5">PDF24 bietet mehr als nur einfaches Drehen – profitieren Sie
+            von diesen cleveren Funktionen:</p>
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-microchip fa-3x text-accent mb-3"></i>
+                        <h5 class="card-title text-primary">Automatisierte Erkennung</h5>
+                        <p class="card-text text-secondary">Unser Tool erkennt oft automatisch falsch orientierte
+                            Textausrichtungen und schlägt Korrekturen vor.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-cubes fa-3x text-accent mb-3"></i>
+                        <h5 class="card-title text-primary">Effiziente Stapelverarbeitung</h5>
+                        <p class="card-text text-secondary">Drehen Sie mehrere Dokumente oder Hunderte von Seiten
+                            innerhalb eines Dokuments in einem Vorgang.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-database fa-3x text-accent mb-3"></i>
+                        <h5 class="card-title text-primary">Metadaten bleiben erhalten</h5>
+                        <p class="card-text text-secondary">Wichtige Informationen und Lesezeichen bleiben nach der Rotation
+                            vollständig intakt.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-images fa-3x text-accent mb-3"></i>
+                        <h5 class="card-title text-primary">Verlustfreie Qualität</h5>
+                        <p class="card-text text-secondary">Ihre Originalauflösung und Bildschärfe bleiben
+                            unangetastet – keine Komprimierung oder Qualitätsverlust beim Drehen.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-undo fa-3x text-accent mb-3"></i>
+                        <h5 class="card-title text-primary">Flexible Korrekturoptionen</h5>
+                        <p class="card-text text-secondary">Sie können Änderungen jederzeit rückgängig machen oder
+                            wiederherstellen, um das perfekte Ergebnis zu erzielen.</p>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i class="fas fa-search fa-3x text-accent mb-3"></i>
+                        <h5 class="card-title text-primary">Durchsuchbare Textebenen erhalten</h5>
+                        <p class="card-text text-secondary">Selbst nach der Rotation bleiben Textebenen durchsuchbar und kopierbar, für vollständige Funktionalität.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="step-guide" class="py-5">
+        <h2 class="text-center text-dark mb-4">So drehen Sie PDF-Seiten – In wenigen Schritten</h2>
+        <p class="text-center text-secondary mb-5">Unser intuitiver Prozess führt Sie schnell zum gewünschten Ergebnis:</p>
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <div class="card shadow-lg bg-white p-4">
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-md-2 text-center">
+                            <div class="step-icon rounded-circle bg-primary text-white p-3 mx-auto d-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px; font-size: 1.8rem;">1</div>
+                        </div>
+                        <div class="col-md-10">
+                            <h5 class="text-primary">PDF-Datei hochladen</h5>
+                            <p class="text-secondary mb-0">Klicken Sie auf den „Datei auswählen“-Button oder ziehen Sie Ihre PDF-Datei(en) einfach per Drag & Drop in den vorgesehenen Bereich.</p>
+                        </div>
+                    </div>
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-md-2 text-center">
+                            <div class="step-icon rounded-circle bg-primary text-white p-3 mx-auto d-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px; font-size: 1.8rem;">2</div>
+                        </div>
+                        <div class="col-md-10">
+                            <h5 class="text-primary">Seiten auswählen & drehen</h5>
+                            <p class="text-secondary mb-0">Wählen Sie die Seiten aus, die gedreht werden sollen. Nutzen Sie die Vorschau und klicken Sie auf die Rotation-Buttons (90°, 180°, 270°), bis die Ausrichtung perfekt ist.</p>
+                        </div>
+                    </div>
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-md-2 text-center">
+                            <div class="step-icon rounded-circle bg-primary text-white p-3 mx-auto d-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px; font-size: 1.8rem;">3</div>
+                        </div>
+                        <div class="col-md-10">
+                            <h5 class="text-primary">Vorschau prüfen</h5>
+                            <p class="text-secondary mb-0">Kontrollieren Sie das Ergebnis in der Live-Vorschau. Nutzen Sie die Rückgängig-Option, falls nötig, um das Layout zu perfektionieren.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center">
+                        <div class="col-md-2 text-center">
+                            <div class="step-icon rounded-circle bg-primary text-white p-3 mx-auto d-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px; font-size: 1.8rem;">4</div>
+                        </div>
+                        <div class="col-md-10">
+                            <h5 class="text-primary">PDF herunterladen</h5>
+                            <p class="text-secondary mb-0">Sobald Sie zufrieden sind, klicken Sie auf „Fertigstellen“ und laden Sie Ihre korrekt ausgerichtete PDF-Datei herunter.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <figure class="figure text-center mt-5">
+            <img src="./images/pdf-rotate-step-guide-workflow.jpeg" class="img-fluid rounded shadow" alt="Illustrierter Workflow zur Rotation von PDF-Seiten mit vier Schritten: Hochladen, Drehen, Prüfen, Herunterladen" width="700" height="400">
+            <figcaption class="figure-caption mt-2">Visueller Workflow: Jeder Schritt klar dargestellt für maximale Benutzerfreundlichkeit.</figcaption>
+        </figure>
+    </section>
+
+    <section id="batch-processing" class="bg-light py-5">
+        <h2 class="text-center text-dark mb-4">Mehrere Dokumente gleichzeitig bearbeiten</h2>
+        <p class="text-center text-secondary mb-5">Sparen Sie Zeit mit unserer robusten Stapelverarbeitungsfunktion:</p>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+                <figure class="figure">
+                    <img src="./images/pdf-rotate-batch-processing.jpeg" class="img-fluid rounded shadow" alt="Übersicht über eine Stapelverarbeitungsschnittstelle für PDF-Rotationen, die mehrere Dateien anzeigt" width="640" height="360">
+                    <figcaption class="figure-caption mt-2">Effektives Batch-Management für bis zu 20 PDF24 gleichzeitig.</figcaption>
+                </figure>
+            </div>
+            <div class="col-md-6 mb-4">
+                <ul class="list-unstyled text-dark">
+                    <li class="my-2"><i class="fas fa-hdd fa-lg text-accent mr-3"></i>Upload von bis zu 20 PDF-Dateien gleichzeitig für effiziente Bearbeitung.</li>
+                    <li class="my-2"><i class="fas fa-sync-alt fa-lg text-accent mr-3"></i>Wenden Sie eine einheitliche Rotation auf alle ausgewählten Dokumente an.</li>
+                    <li class="my-2"><i class="fas fa-hand-pointer fa-lg text-accent mr-3"></i>Individuelle Anpassungsmöglichkeiten pro Dokument innerhalb der Stapelverarbeitung.</li>
+                    <li class="my-2"><i class="fas fa-tasks fa-lg text-accent mr-3"></i>Verfolgen Sie den Fortschritt jeder Datei mit einer klaren Fortschrittsanzeige.</li>
+                    <li class="my-2"><i class="fas fa-file-archive fa-lg text-accent mr-3"></i>Laden Sie alle bearbeiteten Dateien bequem als ZIP-Archiv herunter.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="quality-preservation" class="py-5">
+        <h2 class="text-center text-dark mb-4">Verlustfreie PDF-Bearbeitung – Ihre Qualität hat Priorität</h2>
+        <p class="text-center text-secondary mb-5">Bei PDF24 garantieren wir höchste Qualität bei jeder Operation. Ihre Dokumente bleiben so scharf und klar wie im Original.</p>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 order-md-2">
+                <figure class="figure">
+                    <img src="./images/pdf-rotate-quality-preservation.jpeg" class="img-fluid rounded shadow" alt="Vergleich von zwei PDF-Seiten, eine vor und eine nach der Rotation, mit Fokus auf die Beibehaltung der Text- und Bildqualität" width="640" height="360">
+                    <figcaption class="figure-caption mt-2">Kein Qualitätsverlust: Vektoren und Texte bleiben perfekt.</figcaption>
+                </figure>
+            </div>
+            <div class="col-md-6 mb-4 order-md-1">
+                <ul class="list-unstyled text-dark">
+                    <li class="my-2"><i class="fas fa-image fa-lg text-accent mr-3"></i>Originale Auflösung und Bildqualität bleiben 1:1 erhalten.</li>
+                    <li class="my-2"><i class="fas fa-vector-square fa-lg text-accent mr-3"></i>Vektoren und Grafikelemente werden präzise gedreht, ohne Pixeleffekte.</li>
+                    <li class="my-2"><i class="fas fa-font fa-lg text-accent mr-3"></i>Textebenen bleiben vollständig durchsuchbar und kopierbar.</li>
+                    <li class="my-2"><i class="fas fa-file-alt fa-lg text-accent mr-3"></i>Formulare, Links und andere interaktive Elemente behalten ihre volle Funktionalität.</li>
+                    <li class="my-2"><i class="fas fa-lock fa-lg text-accent mr-3"></i>Digitale Signaturen bleiben nach der Rotation gültig und intakt.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="troubleshooting" class="bg-light py-5">
+        <h2 class="text-center text-dark mb-4">Häufige Fragen zur PDF-Rotation</h2>
+        <p class="text-center text-secondary mb-5">Hier finden Sie Antworten auf die am häufigsten gestellten Fragen zu unserem PDF-Rotationstool:</p>
+        <div class="accordion" id="faqAccordion">
+            <div class="card mb-2 shadow-sm">
+                <div class="card-header" id="headingOne">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left text-primary font-weight-bold" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Warum sind manche Seiten nach dem Scannen falsch orientiert?
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#faqAccordion">
+                    <div class="card-body text-secondary">
+                        Das passiert häufig, wenn der Scanner das Dokument in einer anderen Ausrichtung einzieht, als es beabsichtigt war, oder die automatische Erkennung fehlschlägt. Unser Tool korrigiert dies spielend einfach.
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-2 shadow-sm">
+                <div class="card-header" id="headingTwo">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left collapsed text-primary font-weight-bold" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Kann ich nur bestimmte Seiten eines Dokuments drehen?
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#faqAccordion">
+                    <div class="card-body text-secondary">
+                        Ja, absolut. Unser intuitiver Viewer ermöglicht es Ihnen, einzelne Seiten oder einen ausgewählten Seitenbereich gezielt zu drehen. Sie haben die volle Kontrolle über die Bearbeitung.
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-2 shadow-sm">
+                <div class="card-header" id="headingThree">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left collapsed text-primary font-weight-bold" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Bleiben Formulare und Links nach der Rotation funktionsfähig?
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#faqAccordion">
+                    <div class="card-body text-secondary">
+                        Ja, PDF24 gewährleistet, dass alle interaktiven Elemente wie ausfüllbare Formularfelder, Hyperlinks und Lesezeichen nach der Rotation vollständig funktionsfähig bleiben.
+                    </div>
+                </div>
+            </div>
+             <div class="card mb-2 shadow-sm">
+                <div class="card-header" id="headingFour">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left collapsed text-primary font-weight-bold" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            Wie kann ich mehrere Dokumente gleichzeitig bearbeiten?
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#faqAccordion">
+                    <div class="card-body text-secondary">
+                        Nutzen Sie unsere Stapelverarbeitungsfunktion, indem Sie einfach mehrere PDF-Dateien gleichzeitig hochladen. Sie können dann eine einheitliche Aktion auf alle anwenden oder jede Datei einzeln verwalten.
+                    </div>
+                </div>
+            </div>
+             <div class="card mb-2 shadow-sm">
+                <div class="card-header" id="headingFive">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left collapsed text-primary font-weight-bold" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Was ist der Unterschied zwischen 90° und 270° Rotation?
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#faqAccordion">
+                    <div class="card-body text-secondary">
+                        Eine 90°-Rotation dreht die Seite um ein Viertel im Uhrzeigersinn. Eine 270°-Rotation dreht sie um drei Viertel im Uhrzeigersinn, was dasselbe ist wie eine 90°-Rotation gegen den Uhrzeigersinn. Beide sind für die Korrektur der Ausrichtung nützlich, je nachdem in welche Richtung gedreht werden muss.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rotate-cta" class="text-center py-5 bg-primary rounded shadow-lg text-white mb-5">
+        <h2 class="mb-4">Beginnen Sie jetzt mit der PDF-Rotation!</h2>
+        <p class="lead mb-4">Keine Installation, keine Registrierung – Einfach hochladen und drehen.</p>
+        <a href="#hero-rotation-interface" class="btn btn-accent btn-lg px-5 py-3 font-weight-bold animated-button">
+            <i class="fas fa-upload mr-2"></i> PDF-Datei jetzt hochladen
+        </a>
+        <div class="mt-4">
+            <p class="mb-2">Oder entdecken Sie weitere nützliche Tools:</p>
+            <a href="pdf-merge.html" class="btn btn-outline-light btn-sm mx-1 mb-2"><i class="fas fa-object-group mr-1"></i> PDF zusammenführen</a>
+            <a href="pdf-signature.html" class="btn btn-outline-light btn-sm mx-1 mb-2"><i class="fas fa-signature mr-1"></i> PDF signieren</a>
+            <a href="pdf-convert.html" class="btn btn-outline-light btn-sm mx-1 mb-2"><i class="fas fa-exchange-alt mr-1"></i> PDF konvertieren</a>
+        </div>
+    </section>
+</main><footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="mb-3">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i>
+                    PDF24
+                </h5>
+                <p class="text-muted">Professionelle PDF-Bearbeitung online. Sicher, schnell und DSGVO-konform aus Frankfurt am Main.</p>
+                <div class="mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Schillerstraße 4502, Suite 300<br>
+                        60313 Frankfurt am Main, Deutschland
+                    </small>
+                </div>
+                <div>
+                    <small class="text-muted">
+                        <i class="fas fa-phone mr-1"></i>
+                        +49 69 90013456
+                    </small><br>
+                    <small class="text-muted">
+                        <i class="fas fa-envelope mr-1"></i>
+                        support@skriptumflow.de
+                    </small>
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">PDF-Tools</h6>
+                <ul class="list-unstyled">
+                    <li><a href="pdf-merge.html" class="text-muted small hover-primary">Zusammenführen</a></li>
+                    <li><a href="pdf-signature.html" class="text-muted small hover-primary">Digital Signieren</a></li>
+                    <li><a href="pdf-rotate.html" class="text-muted small hover-primary">Seiten drehen</a></li>
+                    <li><a href="pdf-convert.html" class="text-muted small hover-primary">Konvertieren</a></li>
+                    <li><a href="pdf-ocr.html" class="text-muted small hover-primary">OCR-Erkennung</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Speziallösungen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="education-pdf.html" class="text-muted small hover-primary">Bildungsbereich</a></li>
+                    <li><a href="invoice-pdf.html" class="text-muted small hover-primary">Rechnungen</a></li>
+                    <li><a href="accessible-pdf.html" class="text-muted small hover-primary">Barrierefreiheit</a></li>
+                    <li><a href="cloud-storage.html" class="text-muted small hover-primary">Cloud-Integration</a></li>
+                    <li><a href="secure-pdf.html" class="text-muted small hover-primary">Datensicherheit</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Unternehmen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-muted small hover-primary">Über uns</a></li>
+                    <li><a href="contact.html" class="text-muted small hover-primary">Kontakt & Support</a></li>
+                    <li><a href="terms.html" class="text-muted small hover-primary">AGB</a></li>
+                    <li><a href="privacy.html" class="text-muted small hover-primary">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Vertrauen & Sicherheit</h6>
+                <div class="mb-3">
+                    <small class="text-muted d-block mb-1"><i class="fas fa-shield-alt text-success mr-1"></i> DSGVO-konform</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-lock text-success mr-1"></i> SSL-verschlüsselt</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-server text-success mr-1"></i> Server in Deutschland</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-clock text-success mr-1"></i> 24h Auto-Löschung</small>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-secondary">
+        
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p class="mb-0 small text-muted">
+                    © 2024 PDF24. Alle Rechte vorbehalten. 
+                    Entwickelt in Frankfurt am Main mit <i class="fas fa-heart text-danger"></i> für bessere PDF-Workflows.
+                </p>
+            </div>
+            <div class="col-md-4 text-md-right">
+                <small class="text-muted">Made in Germany</small>
+                <i class="fas fa-flag text-warning ml-1" style="font-size: 0.8rem;"></i>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="cookieConsent" class="position-fixed" style="bottom: 20px; left: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.95); border-radius: 8px; padding: 20px; display: none;">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between">
+            <div class="mb-3 mb-md-0 mr-md-3">
+                <small class="text-light">
+                    <i class="fas fa-cookie-bite text-warning mr-2"></i>
+                    Wir verwenden Cookies, um Ihnen die beste Erfahrung zu bieten. 
+                    <a href="privacy.html" class="text-primary">Mehr erfahren</a>
+                </small>
+            </div>
+            <div class="d-flex">
+                <button type="button" class="btn btn-sm btn-outline-light mr-2" onclick="acceptCookies()">Akzeptieren</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="declineCookies()">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<script>
+// Cookie Consent Management
+function showCookieConsent() {
+    if (!localStorage.getItem('cookieConsent')) {
+        document.getElementById('cookieConsent').style.display = 'block';
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookieConsent', 'accepted');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+function declineCookies() {
+    localStorage.setItem('cookieConsent', 'declined');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+// Show cookie consent on page load
+document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(showCookieConsent, 2000);
+});
+
+// Smooth scrolling for anchor links
+$('a[href^="#"]').on('click', function(event) {
+    var target = $(this.getAttribute('href'));
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: target.offset().top - 80
+        }, 1000);
+    }
+});
+</script>
+
+</body>
+</html>

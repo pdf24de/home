@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR-Text-Erkennung – PDF24 durchsuchen und bearbeiten | PDF24</title>
+    <meta name="description" content="Nutzen Sie unsere Online-OCR, um gescannte PDF-Dateien durchsuchbar und editierbar zu machen – perfekt für Rechnungen, Verträge und Archive.">
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+</head>
+<body>
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-file-pdf text-primary mr-2" style="font-size: 1.5rem;"></i>
+            <span class="font-weight-bold text-dark">PDF24</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="toolsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        PDF-Tools
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="toolsDropdown">
+                        <a class="dropdown-item" href="pdf-merge.html"><i class="fas fa-object-group mr-2"></i>Zusammenführen</a>
+                        <a class="dropdown-item" href="pdf-signature.html"><i class="fas fa-signature mr-2"></i>Digital Signieren</a>
+                        <a class="dropdown-item" href="pdf-rotate.html"><i class="fas fa-redo mr-2"></i>Seiten drehen</a>
+                        <a class="dropdown-item" href="pdf-convert.html"><i class="fas fa-exchange-alt mr-2"></i>Konvertieren</a>
+                        <a class="dropdown-item" href="pdf-ocr.html"><i class="fas fa-eye mr-2"></i>OCR-Texterkennung</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle font-weight-medium" href="#" id="solutionsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Lösungen
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                        <a class="dropdown-item" href="education-pdf.html"><i class="fas fa-graduation-cap mr-2"></i>Bildungsbereich</a>
+                        <a class="dropdown-item" href="invoice-pdf.html"><i class="fas fa-receipt mr-2"></i>Rechnungen</a>
+                        <a class="dropdown-item" href="accessible-pdf.html"><i class="fas fa-universal-access mr-2"></i>Barrierefreiheit</a>
+                        <a class="dropdown-item" href="cloud-storage.html"><i class="fas fa-cloud mr-2"></i>Cloud-Integration</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="secure-pdf.html">Sicherheit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="about.html">Über uns</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link font-weight-medium" href="contact.html">Kontakt</a>
+                </li>
+                <li class="nav-item ml-lg-2">
+                    <a class="btn btn-primary px-4 py-2" href="index.html#upload">PDF bearbeiten</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header><main class="container px-4 py-5">
+    <section class="jumbotron text-center bg-transparent mb-5">
+        <h1 class="display-4 font-weight-bold text-dark">Gescannte PDF24 durchsuchen und bearbeiten</h1>
+        <p class="lead text-secondary mt-3">Machen Sie gescannte PDF24 durchsuchbar und editierbar – mit präziser OCR-Texterkennung in über 100 Sprachen. Unsere KI-gestützte OCR verwandelt Ihre Papierdokumente in voll funktionsfähige digitale Dateien.</p>
+        <a href="#ocr-demo-interface" class="btn btn-primary btn-lg mt-4">OCR jetzt kostenlos testen <i class="fas fa-arrow-right ml-2"></i></a>
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-3 text-center text-muted">
+                <i class="fas fa-check-circle text-accent mr-2"></i>
+                <small>99.5% Erkennungsgenauigkeit</small>
+            </div>
+            <div class="col-md-3 text-center text-muted">
+                <i class="fas fa-language text-accent mr-2"></i>
+                <small>Über 100 Sprachen</small>
+            </div>
+            <div class="col-md-3 text-center text-muted">
+                <i class="fas fa-file-alt text-accent mr-2"></i>
+                <small>Layout-Erhaltung</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="ocr-demo-interface" class="py-5 border-bottom">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="h3 font-weight-bold text-dark">Intelligente OCR-Texterkennung</h2>
+                <p class="text-secondary">Erleben Sie, wie PDF24 Ihre gescannten Dokumente mühelos in durchsuchbaren und editierbaren Text verwandelt. Unser fortschrittlicher Algorithmus erkennt Text präzise, selbst aus komplexen Layouts und schlechter Druckqualität.</p>
+                <ul class="list-unstyled text-secondary mt-4">
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Vorher-Nachher-Vergleich: Original-Scan vs. durchsuchbares PDF</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Mehrsprachige Erkennung mit automatischer Spracherkennung</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Qualitätsindikatoren für optimale Ergebnisse</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Editierbare Textebenen mit Korrekturmöglichkeiten</li>
+                </ul>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-demo-interface-split-screen.jpeg" class="img-fluid rounded shadow" alt="Beispiel-Benutzeroberfläche mit einem gescannten Dokument links und dem durchsuchbaren, bearbeitbaren Text rechts, der die Textschicht hervorhebt." width="960" height="540">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Split-Screen-Ansicht: Original-Scan und erkannter Text</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="recognition-accuracy" class="py-5 border-bottom">
+        <div class="row align-items-center flex-row-reverse">
+            <div class="col-md-6">
+                <h2 class="h3 font-weight-bold text-dark">Höchste Erkennungsgenauigkeit</h2>
+                <p class="text-secondary">Unsere KI-gestützte Texterkennung nutzt modernstes Machine Learning und ist speziell für deutsche Texte und Umlaute optimiert, um eine unübertroffene Präzision zu gewährleisten.</p>
+                <ul class="list-unstyled text-secondary mt-4">
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>99.5% Erkennungsgenauigkeit bei deutschen Texten</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Beibehaltung der Tabellen-Struktur und Spalten-Layouts</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Automatische Rechtschreibkorrektur und Wörterbuch-Abgleich</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Handschrift-Erkennung für gemischte Dokumententypen</li>
+                </ul>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-accuracy-detail.jpeg" class="img-fluid rounded shadow" alt="Detailansicht eines durchsuchbaren PDF24, das die 99,5%ige Genauigkeit der OCR-Texterkennung bei komplexen Tabellen und Fließtexten demonstriert." width="960" height="540">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Detailgenaue Texterkennung, selbst bei komplexen Dokumenten</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="document-types" class="py-5 border-bottom">
+        <h2 class="h3 font-weight-bold text-dark text-center mb-5">Optimiert für alle Dokumenttypen</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column align-items-center text-center">
+                        <i class="fas fa-receipt fa-3x text-primary mb-3"></i>
+                        <h4 class="card-title font-weight-medium text-dark">Rechnungen & Belege</h4>
+                        <p class="card-text text-secondary">Automatisierte Datenextraktion für Beträge, Daten und Posten.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column align-items-center text-center">
+                        <i class="fas fa-file-contract fa-3x text-primary mb-3"></i>
+                        <h4 class="card-title font-weight-medium text-dark">Verträge & Rechtsdokumente</h4>
+                        <p class="card-text text-secondary">Präzise Formatierung und Struktur für juristische Texte.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column align-items-center text-center">
+                        <i class="fas fa-archive fa-3x text-primary mb-3"></i>
+                        <h4 class="card-title font-weight-medium text-dark">Historische Archive</h4>
+                        <p class="card-text text-secondary">Wiederherstellung und Digitalisierung alter Dokumente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column align-items-center text-center">
+                        <i class="fas fa-chart-line fa-3x text-primary mb-3"></i>
+                        <h4 class="card-title font-weight-medium text-dark">Technische Zeichnungen</h4>
+                        <p class="card-text text-secondary">Erkennung von Text und Symbolen in schematischen Darstellungen.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column align-items-center text-center">
+                        <i class="fas fa-wpforms fa-3x text-primary mb-3"></i>
+                        <h4 class="card-title font-weight-medium text-dark">Formulare</h4>
+                        <p class="card-text text-secondary">Checkboxes und Felder werden korrekt zugeordnet und erkannt.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-document-type-collage.jpeg" class="img-fluid rounded shadow" alt="Collage verschiedener Dokumenttypen wie Rechnungen, Verträge, alte Zeitungsartikel und Formulare, die die Vielseitigkeit unserer OCR-Lösung zur Bearbeitung unterschiedlichster gescannter Dokumente demonstriert." width="640" height="480">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Ein intelligentes System für jede Art von Dokument.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="language-support" class="py-5 border-bottom">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="h3 font-weight-bold text-dark">Weltweite Sprach-Unterstützung</h2>
+                <p class="text-secondary">PDF24 OCR unterstützt über 100 Sprachen und Dialekte, wodurch Sie Dokumente aus der ganzen Welt verarbeiten können. Unsere automatische Spracherkennung sorgt für reibungslose Workflows, selbst bei gemischten Sprachen.</p>
+                <ul class="list-unstyled text-secondary mt-4">
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Nativer Zeichensatz für alle wichtigen Sprachen</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Unterstützung für Rechts-nach-Links-Sprachen wie Arabisch und Hebräisch</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Spezialisierte Erkennung für asiatische Sprachen (Chinesisch, Japanisch, Koreanisch)</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Erkennung von kyrillischen und lateinischen Schrift-Kombinationen</li>
+                </ul>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-language-world-map.jpeg" class="img-fluid rounded shadow" alt="Eine animierte Weltkarte, die leuchtende Linien von Frankfurt am Main zu über 100 verschiedenen Regionen auf der ganzen Welt zeigt und die globale Sprachunterstützung der PDF24 OCR-Technologie symbolisiert." width="960" height="540">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Weltweite Texterkennung in über 100 Sprachen.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="business-applications" class="py-5 border-bottom">
+        <h2 class="h3 font-weight-bold text-dark text-center mb-5">Geschäftliche Anwendungen</h2>
+        <div class="row">
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title font-weight-medium text-dark">Digitalisierung von Papierarchiven</h5>
+                        <p class="card-text text-secondary">Machen Sie Ihre physischen Dokumente durchsuchbar für einfache Compliance und schnellen Zugriff.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title font-weight-medium text-dark">Automatisierte Rechnungsverarbeitung</h5>
+                        <p class="card-text text-secondary">Beschleunigen Sie die Verarbeitung von Rechnungen durch automatische Datenextraktion.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title font-weight-medium text-dark">Effektives Vertragsmanagement</h5>
+                        <p class="card-text text-secondary">Finden Sie wichtige Klauseln in Sekunden durch durchsuchbare Verträge.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title font-weight-medium text-dark">Digitalisierung von Personalakten</h5>
+                        <p class="card-text text-secondary">Sichere und durchsuchbare HR-Akten für verbesserte Zugänglichkeit.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title font-weight-medium text-dark">Qualitätskontrolle</h5>
+                        <p class="card-text text-secondary">Automatische Textvalidierung für höchste Genauigkeit in Ihren Dokumenten.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-business-applications.jpeg" class="img-fluid rounded shadow" alt="Eine anschauliche Infografik, die den Workflow der Digitalisierung von Dokumenten in verschiedenen Geschäftsbereichen darstellt, wie Finanzen (Rechnungen), Personalwesen (HR-Akten) und Recht (Verträge)." width="640" height="480">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Optimieren Sie Ihre Geschäftsabläufe mit PDF24.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="quality-enhancement" class="py-5 border-bottom">
+        <div class="row align-items-center flex-row-reverse">
+            <div class="col-md-6">
+                <h2 class="h3 font-weight-bold text-dark">Automatische Bildverbesserung</h2>
+                <p class="text-secondary">Um die Erkennungsgenauigkeit zu maximieren, optimiert PDF24 Ihre gescannten Bilder automatisch. Wir korrigieren häufige Probleme wie schiefe Scans, Schatten oder geringen Kontrast.</p>
+                <ul class="list-unstyled text-secondary mt-4">
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Automatische Entrauschung und Kontrastoptimierung</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Schiefe-Korrektur für perfekt ausgerichtete Dokumente</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Schatten-Entfernung und Beleuchtungs-Ausgleich</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Auflösungs-Enhancement für bessere Lesbarkeit</li>
+                </ul>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-image-enhancement.jpeg" class="img-fluid rounded shadow" alt="Eine Vorher-Nachher-Darstellung, die ein schlecht gescanntes, schiefes und dunkles Dokument links zeigt und dasselbe Dokument rechts, das durch PDF24s automatische Bildverbesserung klar, gerade und kontrastreich verbessert wurde." width="960" height="540">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Verbesserte Bildqualität für präzisere OCR-Ergebnisse.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="data-extraction" class="py-5 border-bottom">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="h3 font-weight-bold text-dark">Intelligente Datenextraktion</h2>
+                <p class="text-secondary">Neben der reinen Texterkennung bietet PDF24 auch intelligente Datenextraktion. Automatisieren Sie die Erfassung wichtiger Informationen aus Rechnungen, Formularen oder Verträgen.</p>
+                <ul class="list-unstyled text-secondary mt-4">
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Automatische Extraktion von Rechnungsdaten (Betrag, Datum, MwSt.)</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Erkennung und Zuordnung von Kontaktdaten und Adressen</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Umwandlung von Tabellendaten in strukturierte CSV/Excel-Formate</li>
+                    <li><i class="fas fa-caret-right text-primary mr-2"></i>Metadaten-Extraktion für automatische Archivierung</li>
+                </ul>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <figure class="figure w-100 mb-0">
+                    <img src="./images/ocr-data-extraction.jpeg" class="img-fluid rounded shadow" alt="Eine schematische Darstellung des Datenextraktionsprozesses: Ein gescanntes Rechnungsdokument wird durch die OCR-Software verarbeitet, wobei spezifische Felder wie 'Rechnungsnummer', 'Gesamtbetrag', 'Datum' und 'Posten' in ein strukturiertes Tabellenformat extrahiert werden." width="960" height="540">
+                    <figcaption class="figure-caption text-center mt-2 text-secondary">Automatisieren Sie die Datenerfassung aus Ihren Dokumenten.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="ocr-cta" class="py-5 text-center bg-light rounded shadow-sm">
+        <h2 class="h3 font-weight-bold text-dark mb-4">Digitalisierung jetzt starten</h2>
+        <p class="lead text-secondary mb-4">Erleben Sie die Leistungsfähigkeit von PDF24 und vereinfachen Sie Ihr Dokumentenmanagement. Wählen Sie die Option, die am besten zu Ihren Bedürfnissen passt:</p>
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary">Kostenlos testen</h4>
+                        <p class="card-text text-secondary">OCR für bis zu 5 Seiten täglich. Ideal zum Kennenlernen.</p>
+                        <a href="#" class="btn btn-outline-primary mt-3">Kostenlos starten</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-primary shadow">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary">Premium-OCR</h4>
+                        <p class="card-text text-secondary">Unbegrenzte Verarbeitung und erweiterte Funktionen für höchste Produktivität.</p>
+                        <a href="#" class="btn btn-primary mt-3">Premium Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary">API-Integration</h4>
+                        <p class="card-text text-secondary">Automatisieren Sie Ihre Workflows mit unserer leistungsstarken API.</p>
+                        <a href="#" class="btn btn-outline-primary mt-3">API-Doku anfordern</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="text-secondary mt-5">Sie benötigen eine individuelle Lösung für Ihr Unternehmen oder ein Großprojekt? Kontaktieren Sie uns für eine persönliche Beratung.</p>
+        <a href="contact.html" class="btn btn-dark mt-3">Beratung anfragen <i class="fas fa-phone-alt ml-2"></i></a>
+    </section>
+</main><footer class="bg-dark text-light py-5 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="mb-3">
+                    <i class="fas fa-file-pdf text-primary mr-2"></i>
+                    PDF24
+                </h5>
+                <p class="text-muted">Professionelle PDF-Bearbeitung online. Sicher, schnell und DSGVO-konform aus Frankfurt am Main.</p>
+                <div class="mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-map-marker-alt mr-1"></i>
+                        Schillerstraße 4502, Suite 300<br>
+                        60313 Frankfurt am Main, Deutschland
+                    </small>
+                </div>
+                <div>
+                    <small class="text-muted">
+                        <i class="fas fa-phone mr-1"></i>
+                        +49 69 90013456
+                    </small><br>
+                    <small class="text-muted">
+                        <i class="fas fa-envelope mr-1"></i>
+                        support@skriptumflow.de
+                    </small>
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">PDF-Tools</h6>
+                <ul class="list-unstyled">
+                    <li><a href="pdf-merge.html" class="text-muted small hover-primary">Zusammenführen</a></li>
+                    <li><a href="pdf-signature.html" class="text-muted small hover-primary">Digital Signieren</a></li>
+                    <li><a href="pdf-rotate.html" class="text-muted small hover-primary">Seiten drehen</a></li>
+                    <li><a href="pdf-convert.html" class="text-muted small hover-primary">Konvertieren</a></li>
+                    <li><a href="pdf-ocr.html" class="text-muted small hover-primary">OCR-Erkennung</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Speziallösungen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="education-pdf.html" class="text-muted small hover-primary">Bildungsbereich</a></li>
+                    <li><a href="invoice-pdf.html" class="text-muted small hover-primary">Rechnungen</a></li>
+                    <li><a href="accessible-pdf.html" class="text-muted small hover-primary">Barrierefreiheit</a></li>
+                    <li><a href="cloud-storage.html" class="text-muted small hover-primary">Cloud-Integration</a></li>
+                    <li><a href="secure-pdf.html" class="text-muted small hover-primary">Datensicherheit</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Unternehmen</h6>
+                <ul class="list-unstyled">
+                    <li><a href="about.html" class="text-muted small hover-primary">Über uns</a></li>
+                    <li><a href="contact.html" class="text-muted small hover-primary">Kontakt & Support</a></li>
+                    <li><a href="terms.html" class="text-muted small hover-primary">AGB</a></li>
+                    <li><a href="privacy.html" class="text-muted small hover-primary">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h6 class="mb-3 text-uppercase">Vertrauen & Sicherheit</h6>
+                <div class="mb-3">
+                    <small class="text-muted d-block mb-1"><i class="fas fa-shield-alt text-success mr-1"></i> DSGVO-konform</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-lock text-success mr-1"></i> SSL-verschlüsselt</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-server text-success mr-1"></i> Server in Deutschland</small>
+                    <small class="text-muted d-block mb-1"><i class="fas fa-clock text-success mr-1"></i> 24h Auto-Löschung</small>
+                </div>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-secondary">
+        
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p class="mb-0 small text-muted">
+                    © 2024 PDF24. Alle Rechte vorbehalten. 
+                    Entwickelt in Frankfurt am Main mit <i class="fas fa-heart text-danger"></i> für bessere PDF-Workflows.
+                </p>
+            </div>
+            <div class="col-md-4 text-md-right">
+                <small class="text-muted">Made in Germany</small>
+                <i class="fas fa-flag text-warning ml-1" style="font-size: 0.8rem;"></i>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="cookieConsent" class="position-fixed" style="bottom: 20px; left: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.95); border-radius: 8px; padding: 20px; display: none;">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between">
+            <div class="mb-3 mb-md-0 mr-md-3">
+                <small class="text-light">
+                    <i class="fas fa-cookie-bite text-warning mr-2"></i>
+                    Wir verwenden Cookies, um Ihnen die beste Erfahrung zu bieten. 
+                    <a href="privacy.html" class="text-primary">Mehr erfahren</a>
+                </small>
+            </div>
+            <div class="d-flex">
+                <button type="button" class="btn btn-sm btn-outline-light mr-2" onclick="acceptCookies()">Akzeptieren</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="declineCookies()">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+<script>
+// Cookie Consent Management
+function showCookieConsent() {
+    if (!localStorage.getItem('cookieConsent')) {
+        document.getElementById('cookieConsent').style.display = 'block';
+    }
+}
+
+function acceptCookies() {
+    localStorage.setItem('cookieConsent', 'accepted');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+function declineCookies() {
+    localStorage.setItem('cookieConsent', 'declined');
+    document.getElementById('cookieConsent').style.display = 'none';
+}
+
+// Show cookie consent on page load
+document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(showCookieConsent, 2000);
+});
+
+// Smooth scrolling for anchor links
+$('a[href^="#"]').on('click', function(event) {
+    var target = $(this.getAttribute('href'));
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: target.offset().top - 80
+        }, 1000);
+    }
+});
+</script>
+
+</body>
+</html>
